@@ -1,0 +1,7 @@
+Course Evaluation ID: TXT-003
+Course: CS301 - Information Retrieval and Search Engines
+Department: Computer Science | Term: Fall 2025
+Student Rating: 3.2 / 5.0
+
+Strengths: Instructor explained theoretical concepts clearly.
+Areas for Improvement: Aging desktop machines in Lab B lacked sufficient memory, and delayed marking of coursework meant we received comments only after the final exam.

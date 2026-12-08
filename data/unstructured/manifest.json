@@ -1,0 +1,1142 @@
+[
+  {
+    "doc_id": "PDF-001",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-001_STU-1005_CS405.pdf",
+    "title": "Academic Integrity Committee Report: Citation Violation (STU-1005)",
+    "student_id": "STU-1005",
+    "course_code": "CS405",
+    "department": "Computer Science",
+    "term": "Spring 2026",
+    "author": "Dr. Clara Lindqvist",
+    "topic_tags": [
+      "academic_integrity",
+      "policy_sec_402"
+    ]
+  },
+  {
+    "doc_id": "PDF-002",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-002_STU-1010_DA210.pdf",
+    "title": "Committee Investigation: Unattributed Source Replication (STU-1010)",
+    "student_id": "STU-1010",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Prof. Gregory Vance",
+    "topic_tags": [
+      "academic_integrity",
+      "policy_sec_402"
+    ]
+  },
+  {
+    "doc_id": "PDF-003",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-003_STU-1015_IS412.pdf",
+    "title": "Disciplinary Panel Review: Improper Textual Borrowing (STU-1015)",
+    "student_id": "STU-1015",
+    "course_code": "IS412",
+    "department": "Information Systems",
+    "term": "Spring 2026",
+    "author": "Dr. Nadia Al-Mansoor",
+    "topic_tags": [
+      "academic_integrity",
+      "policy_sec_402"
+    ]
+  },
+  {
+    "doc_id": "PDF-004",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-004_STU-1020_SE208.pdf",
+    "title": "Plagiarism Screening Summary and Turnitin Audit (STU-1020)",
+    "student_id": "STU-1020",
+    "course_code": "SE208",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Prof. Samuel Chen",
+    "topic_tags": [
+      "academic_integrity",
+      "policy_sec_402"
+    ]
+  },
+  {
+    "doc_id": "PDF-005",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-005_STU-1025_CS405.pdf",
+    "title": "Academic Misconduct Inquiry: Uncredited Online Material (STU-1025)",
+    "student_id": "STU-1025",
+    "course_code": "CS405",
+    "department": "Computer Science",
+    "term": "Spring 2026",
+    "author": "Dr. Evelyn Harper",
+    "topic_tags": [
+      "academic_integrity",
+      "policy_sec_402"
+    ]
+  },
+  {
+    "doc_id": "PDF-006",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-006_STU-1042_DA210.pdf",
+    "title": "Academic Intervention Report: Probation Recovery Plan (STU-1042)",
+    "student_id": "STU-1042",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Dr. Marcus Sterling",
+    "topic_tags": [
+      "probation_advising",
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "PDF-007",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-007_STU-1049_CS301.pdf",
+    "title": "Retention Committee Case Review: Low Cumulative GPA (STU-1049)",
+    "student_id": "STU-1049",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Dr. Evelyn Harper",
+    "topic_tags": [
+      "probation_advising",
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "PDF-008",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-008_STU-1056_SE104.pdf",
+    "title": "Early Alert Intervention Summary for At-Risk Undergraduate (STU-1056)",
+    "student_id": "STU-1056",
+    "course_code": "SE104",
+    "department": "Software Engineering",
+    "term": "Fall 2025",
+    "author": "Prof. Samuel Chen",
+    "topic_tags": [
+      "probation_advising",
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "PDF-009",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-009_STU-1063_IS412.pdf",
+    "title": "Student Progress Audit: Mandatory Tutoring Referral (STU-1063)",
+    "student_id": "STU-1063",
+    "course_code": "IS412",
+    "department": "Information Systems",
+    "term": "Spring 2026",
+    "author": "Dr. Nadia Al-Mansoor",
+    "topic_tags": [
+      "probation_advising",
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "PDF-010",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-010_STU-1070_DA315.pdf",
+    "title": "Academic Standing Review: Semester Recovery Milestones (STU-1070)",
+    "student_id": "STU-1070",
+    "course_code": "DA315",
+    "department": "Data Analytics",
+    "term": "Fall 2025",
+    "author": "Prof. Gregory Vance",
+    "topic_tags": [
+      "probation_advising",
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "PDF-011",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-011_STU-1077_CS101.pdf",
+    "title": "Attendance Compliance Report: Excessive Unexcused Absences (STU-1077)",
+    "student_id": "STU-1077",
+    "course_code": "CS101",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Dr. Clara Lindqvist",
+    "topic_tags": [
+      "chronic_absenteeism",
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "PDF-012",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-012_STU-1084_SE208.pdf",
+    "title": "Seminar Participation Review: Repeated Class Non-Attendance (STU-1084)",
+    "student_id": "STU-1084",
+    "course_code": "SE208",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Dr. Marcus Sterling",
+    "topic_tags": [
+      "chronic_absenteeism",
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "PDF-013",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-013_STU-1091_IS310.pdf",
+    "title": "Laboratory Engagement Audit: Missed Practical Sessions (STU-1091)",
+    "student_id": "STU-1091",
+    "course_code": "IS310",
+    "department": "Information Systems",
+    "term": "Fall 2025",
+    "author": "Dr. Evelyn Harper",
+    "topic_tags": [
+      "chronic_absenteeism",
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "PDF-014",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-014_STU-1098_DA210.pdf",
+    "title": "Student Attendance Intervention: Chronic Absenteeism Notice (STU-1098)",
+    "student_id": "STU-1098",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Prof. Samuel Chen",
+    "topic_tags": [
+      "chronic_absenteeism",
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "PDF-015",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-015_STU-1105_CS101.pdf",
+    "title": "Cohort Participation Dossier: Persistent Morning Absence (STU-1105)",
+    "student_id": "STU-1105",
+    "course_code": "CS101",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Dr. Nadia Al-Mansoor",
+    "topic_tags": [
+      "chronic_absenteeism",
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "PDF-016",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-016_STU-1023_IS412.pdf",
+    "title": "Departmental Infrastructure Audit: Laboratory Workstations (STU-1023)",
+    "student_id": "STU-1023",
+    "course_code": "IS412",
+    "department": "Information Systems",
+    "term": "Spring 2026",
+    "author": "Dr. Clara Lindqvist",
+    "topic_tags": [
+      "lab_infrastructure",
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "PDF-017",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-017_STU-1024_SE208.pdf",
+    "title": "Curriculum Quality Review: Computing Facilities and Grading (STU-1024)",
+    "student_id": "STU-1024",
+    "course_code": "SE208",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Dr. Marcus Sterling",
+    "topic_tags": [
+      "lab_infrastructure",
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "PDF-018",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-018_STU-1026_DA102.pdf",
+    "title": "Annual Resource Assessment: Hardware Aging and Software Access (STU-1026)",
+    "student_id": "STU-1026",
+    "course_code": "DA102",
+    "department": "Data Analytics",
+    "term": "Fall 2025",
+    "author": "Prof. Samuel Chen",
+    "topic_tags": [
+      "lab_infrastructure",
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "PDF-019",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-019_STU-1027_IS310.pdf",
+    "title": "Teaching Environment Audit: Lab Equipment and Feedback Delays (STU-1027)",
+    "student_id": "STU-1027",
+    "course_code": "IS310",
+    "department": "Information Systems",
+    "term": "Fall 2025",
+    "author": "Dr. Nadia Al-Mansoor",
+    "topic_tags": [
+      "lab_infrastructure",
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "PDF-020",
+    "doc_type": "PDF Report",
+    "file_path": "data/unstructured/pdf_reports/PDF-020_STU-1029_CS204.pdf",
+    "title": "Capstone Supervision Audit: Senior Thesis Ethics and Methods (STU-1029)",
+    "student_id": "STU-1029",
+    "course_code": "CS204",
+    "department": "Computer Science",
+    "term": "Spring 2026",
+    "author": "Dr. Clara Lindqvist",
+    "topic_tags": [
+      "capstone_mentorship",
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "DOCX-001",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-001_STU-1004_DA210.docx",
+    "title": "Database Indexing and B-Tree Query Optimization Report \u2014 Owen Delgado",
+    "student_id": "STU-1004",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Owen Delgado",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "DOCX-002",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-002_STU-1009_DA210.docx",
+    "title": "Relational Schema Normalization and SQL Execution Plan Analysis \u2014 Nadia Mercer",
+    "student_id": "STU-1009",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Nadia Mercer",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "DOCX-003",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-003_STU-1013_DA210.docx",
+    "title": "Comparative Study of Clustered vs Non-Clustered SQL Indexes \u2014 Victor Kim",
+    "student_id": "STU-1013",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Victor Kim",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "DOCX-004",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-004_STU-1018_DA210.docx",
+    "title": "Transaction Isolation and Query Latency Tuning in SQLite \u2014 Noah Chen",
+    "student_id": "STU-1018",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Noah Chen",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "DOCX-005",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-005_STU-1023_DA210.docx",
+    "title": "Designing High-Throughput Academic Database Schemas \u2014 Ethan Shah",
+    "student_id": "STU-1023",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Ethan Shah",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "DOCX-006",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-006_STU-1027_CS301.docx",
+    "title": "Dense Passage Retrieval Using Sentence Transformers and FAISS \u2014 Chloe Alvarez",
+    "student_id": "STU-1027",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Chloe Alvarez",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "DOCX-007",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-007_STU-1032_CS405.docx",
+    "title": "Bridging Vocabulary Mismatch with Semantic Embeddings in IR \u2014 Daniel Alvarez",
+    "student_id": "STU-1032",
+    "course_code": "CS405",
+    "department": "Computer Science",
+    "term": "Spring 2026",
+    "author": "Daniel Alvarez",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "DOCX-008",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-008_STU-1036_CS301.docx",
+    "title": "Hybrid Reciprocal Rank Fusion Combining BM25 and MiniLM \u2014 Noah Singh",
+    "student_id": "STU-1036",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Noah Singh",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "DOCX-009",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-009_STU-1039_CS405.docx",
+    "title": "Evaluating Neural Language Encoders on Academic Document Search \u2014 Sofia Gallagher",
+    "student_id": "STU-1039",
+    "course_code": "CS405",
+    "department": "Computer Science",
+    "term": "Spring 2026",
+    "author": "Sofia Gallagher",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "DOCX-010",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-010_STU-1044_CS301.docx",
+    "title": "Cross-Modal Retrieval Architecture for Educational Repositories \u2014 Aisha Brooks",
+    "student_id": "STU-1044",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Aisha Brooks",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "DOCX-011",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-011_STU-1048_SE402.docx",
+    "title": "Senior Capstone Proposal: Unified Campus Knowledge Portal \u2014 Julian Morales",
+    "student_id": "STU-1048",
+    "course_code": "SE402",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Julian Morales",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "DOCX-012",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-012_STU-1053_SE402.docx",
+    "title": "Capstone Methodology: Automated Document Classification with SVM \u2014 Lucas Shah",
+    "student_id": "STU-1053",
+    "course_code": "SE402",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Lucas Shah",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "DOCX-013",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-013_STU-1058_SE402.docx",
+    "title": "Research Design: Fair Evaluation of Polyglot IR Systems \u2014 Priya Mercer",
+    "student_id": "STU-1058",
+    "course_code": "SE402",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Priya Mercer",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "DOCX-014",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-014_STU-1062_SE402.docx",
+    "title": "Thesis Draft: Privacy-Preserving Academic Analytics \u2014 Leila Gallagher",
+    "student_id": "STU-1062",
+    "course_code": "SE402",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Leila Gallagher",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "DOCX-015",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-015_STU-1067_SE402.docx",
+    "title": "Capstone Evaluation: Usability Testing of Faceted Search \u2014 Ethan Alvarez",
+    "student_id": "STU-1067",
+    "course_code": "SE402",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Ethan Alvarez",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "DOCX-016",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-016_STU-1071_IS412.docx",
+    "title": "Ethics Essay: Citation Standards and Originality in Computing \u2014 Nadia Bennett",
+    "student_id": "STU-1071",
+    "course_code": "IS412",
+    "department": "Information Systems",
+    "term": "Spring 2026",
+    "author": "Nadia Bennett",
+    "topic_tags": [
+      "academic_integrity"
+    ]
+  },
+  {
+    "doc_id": "DOCX-017",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-017_STU-1074_DA210.docx",
+    "title": "Coursework Lab: Indexing Millions of Enrollment Records \u2014 Julian Gallagher",
+    "student_id": "STU-1074",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Julian Gallagher",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "DOCX-018",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-018_STU-1079_CS301.docx",
+    "title": "NLP Lab Report: Cosine Similarity vs Okapi BM25 Ranking \u2014 Noah Kowalski",
+    "student_id": "STU-1079",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Noah Kowalski",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "DOCX-019",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-019_STU-1083_SE402.docx",
+    "title": "Capstone Progress Report: Sprint 3 Integration Benchmarks \u2014 Victor Brooks",
+    "student_id": "STU-1083",
+    "course_code": "SE402",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Victor Brooks",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "DOCX-020",
+    "doc_type": "Assignment",
+    "file_path": "data/unstructured/docx_assignments/DOCX-020_STU-1088_CS301.docx",
+    "title": "Information Retrieval Assignment: Inverted Index Compression \u2014 Maya Turner",
+    "student_id": "STU-1088",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Maya Turner",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "EML-001",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-001_STU-1005_CS101.eml",
+    "title": "[CS101] Request for Coursework Deadline Extension - STU-1005",
+    "student_id": "STU-1005",
+    "course_code": "CS101",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "priya.chen.1005@smartedu.edu",
+    "topic_tags": [
+      "deadline_extension"
+    ]
+  },
+  {
+    "doc_id": "EML-002",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-002_STU-1010_DA315.eml",
+    "title": "[DA315] Seeking Extra Time on Upcoming Lab Submission - STU-1010",
+    "student_id": "STU-1010",
+    "course_code": "DA315",
+    "department": "Data Analytics",
+    "term": "Fall 2025",
+    "author": "daniel.chen.1010@smartedu.edu",
+    "topic_tags": [
+      "deadline_extension"
+    ]
+  },
+  {
+    "doc_id": "EML-003",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-003_STU-1015_IS310.eml",
+    "title": "[IS310] Extenuating Personal Hardship: Assignment Deferral Request - STU-1015",
+    "student_id": "STU-1015",
+    "course_code": "IS310",
+    "department": "Information Systems",
+    "term": "Fall 2025",
+    "author": "aisha.foster.1015@smartedu.edu",
+    "topic_tags": [
+      "deadline_extension"
+    ]
+  },
+  {
+    "doc_id": "EML-004",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-004_STU-1020_SE104.eml",
+    "title": "[SE104] Medical Documentation and Deadline Extension Inquiry - STU-1020",
+    "student_id": "STU-1020",
+    "course_code": "SE104",
+    "department": "Software Engineering",
+    "term": "Fall 2025",
+    "author": "nadia.sato.1020@smartedu.edu",
+    "topic_tags": [
+      "deadline_extension"
+    ]
+  },
+  {
+    "doc_id": "EML-005",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-005_STU-1025_CS101.eml",
+    "title": "[CS101] Requesting Additional Days to Complete Project Report - STU-1025",
+    "student_id": "STU-1025",
+    "course_code": "CS101",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "tessa.hassan.1025@smartedu.edu",
+    "topic_tags": [
+      "deadline_extension"
+    ]
+  },
+  {
+    "doc_id": "EML-006",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-006_STU-1063_IS105.eml",
+    "title": "[IS105] Attendance Warning: Missed Lectures and Labs - STU-1063",
+    "student_id": "STU-1063",
+    "course_code": "IS105",
+    "department": "Information Systems",
+    "term": "Fall 2025",
+    "author": "dr..nadia.al-mansoor@smartedu.edu",
+    "topic_tags": [
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "EML-007",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-007_STU-1070_DA102.eml",
+    "title": "[DA102] Follow-Up Regarding Repeated Absence from Morning Seminars - STU-1070",
+    "student_id": "STU-1070",
+    "course_code": "DA102",
+    "department": "Data Analytics",
+    "term": "Fall 2025",
+    "author": "prof..gregory.vance@smartedu.edu",
+    "topic_tags": [
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "EML-008",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-008_STU-1077_CS301.eml",
+    "title": "[CS301] Personal Hardship Causing Missed Classes This Month - STU-1077",
+    "student_id": "STU-1077",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "dr..clara.lindqvist@smartedu.edu",
+    "topic_tags": [
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "EML-009",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-009_STU-1084_SE306.eml",
+    "title": "[SE306] Urgent: Low Attendance Rate in Core Course - STU-1084",
+    "student_id": "STU-1084",
+    "course_code": "SE306",
+    "department": "Software Engineering",
+    "term": "Fall 2025",
+    "author": "dr..marcus.sterling@smartedu.edu",
+    "topic_tags": [
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "EML-010",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-010_STU-1091_IS412.eml",
+    "title": "[IS412] Check-In After Missing Three Consecutive Lab Sessions - STU-1091",
+    "student_id": "STU-1091",
+    "course_code": "IS412",
+    "department": "Information Systems",
+    "term": "Spring 2026",
+    "author": "dr..evelyn.harper@smartedu.edu",
+    "topic_tags": [
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "EML-011",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-011_STU-1098_DA315.eml",
+    "title": "[DA315] Academic Probation Advising Appointment Required - STU-1098",
+    "student_id": "STU-1098",
+    "course_code": "DA315",
+    "department": "Data Analytics",
+    "term": "Fall 2025",
+    "author": "prof..samuel.chen@smartedu.edu",
+    "topic_tags": [
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "EML-012",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-012_STU-1105_CS204.eml",
+    "title": "[CS204] GPA Recovery Strategy and Spring Course Load Adjustment - STU-1105",
+    "student_id": "STU-1105",
+    "course_code": "CS204",
+    "department": "Computer Science",
+    "term": "Spring 2026",
+    "author": "dr..nadia.al-mansoor@smartedu.edu",
+    "topic_tags": [
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "EML-013",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-013_STU-1112_SE306.eml",
+    "title": "[SE306] Mandatory Advising Check-In: Academic Standing Update - STU-1112",
+    "student_id": "STU-1112",
+    "course_code": "SE306",
+    "department": "Software Engineering",
+    "term": "Fall 2025",
+    "author": "prof..gregory.vance@smartedu.edu",
+    "topic_tags": [
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "EML-014",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-014_STU-1119_IS310.eml",
+    "title": "[IS310] Support Plan Following Below-Threshold Semester Grades - STU-1119",
+    "student_id": "STU-1119",
+    "course_code": "IS310",
+    "department": "Information Systems",
+    "term": "Fall 2025",
+    "author": "dr..clara.lindqvist@smartedu.edu",
+    "topic_tags": [
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "EML-015",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-015_STU-1007_IS220.eml",
+    "title": "[IS220] Tutoring Referral and Study Schedule Review - STU-1007",
+    "student_id": "STU-1007",
+    "course_code": "IS220",
+    "department": "Information Systems",
+    "term": "Spring 2026",
+    "author": "dr..evelyn.harper@smartedu.edu",
+    "topic_tags": [
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "EML-016",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-016_STU-1047_IS310.eml",
+    "title": "[IS310] Capstone Research Supervision and Weekly Meeting Slot - STU-1047",
+    "student_id": "STU-1047",
+    "course_code": "IS310",
+    "department": "Information Systems",
+    "term": "Fall 2025",
+    "author": "amara.gallagher.1047@smartedu.edu",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "EML-017",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-017_STU-1051_IS105.eml",
+    "title": "[IS105] Senior Thesis Topic Approval and Literature Scope - STU-1051",
+    "student_id": "STU-1051",
+    "course_code": "IS105",
+    "department": "Information Systems",
+    "term": "Fall 2025",
+    "author": "maya.mercer.1051@smartedu.edu",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "EML-018",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-018_STU-1053_CS405.eml",
+    "title": "[CS405] Feedback Request on Capstone Architecture Draft - STU-1053",
+    "student_id": "STU-1053",
+    "course_code": "CS405",
+    "department": "Computer Science",
+    "term": "Spring 2026",
+    "author": "lucas.shah.1053@smartedu.edu",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "EML-019",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-019_STU-1057_CS101.eml",
+    "title": "[CS101] Research Ethics Form and Dataset Access Inquiry - STU-1057",
+    "student_id": "STU-1057",
+    "course_code": "CS101",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "julian.kowalski.1057@smartedu.edu",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "EML-020",
+    "doc_type": "Advising Email",
+    "file_path": "data/unstructured/emails/EML-020_STU-1059_IS412.eml",
+    "title": "[IS412] Clarification on Proper Attribution for External Code Snippets - STU-1059",
+    "student_id": "STU-1059",
+    "course_code": "IS412",
+    "department": "Information Systems",
+    "term": "Spring 2026",
+    "author": "chloe.bennett.1059@smartedu.edu",
+    "topic_tags": [
+      "academic_integrity"
+    ]
+  },
+  {
+    "doc_id": "TXT-001",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-001_STU-1006_DA210.txt",
+    "title": "Course Feedback: Outdated Lab Computers and Slow Grading (DA210)",
+    "student_id": "STU-1006",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "TXT-002",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-002_STU-1011_SE208.txt",
+    "title": "Student Evaluation: Aging Workstations and Delayed TA Feedback (SE208)",
+    "student_id": "STU-1011",
+    "course_code": "SE208",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "TXT-003",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-003_STU-1016_CS301.txt",
+    "title": "End-of-Term Survey: Hardware Bottlenecks in Practical Sessions (CS301)",
+    "student_id": "STU-1016",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "TXT-004",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-004_STU-1021_CS204.txt",
+    "title": "Lab Resource Critique: Slow Grading Turnaround and Software Crashes (CS204)",
+    "student_id": "STU-1021",
+    "course_code": "CS204",
+    "department": "Computer Science",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "TXT-005",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-005_STU-1026_DA210.txt",
+    "title": "Cohort Feedback: Need Modern GPUs and Faster Assignment Marking (DA210)",
+    "student_id": "STU-1026",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "TXT-006",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-006_STU-1031_DA210.txt",
+    "title": "Course Evaluation: Excellent SQL Indexing and Query Tuning Labs (DA210)",
+    "student_id": "STU-1031",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "TXT-007",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-007_STU-1036_DA210.txt",
+    "title": "Student Feedback: Practical B-Tree Optimization Exercises Were Valuable (DA210)",
+    "student_id": "STU-1036",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "TXT-008",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-008_STU-1041_DA210.txt",
+    "title": "Teaching Feedback: Clear Normalization Walkthroughs in DA210 (DA210)",
+    "student_id": "STU-1041",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "TXT-009",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-009_STU-1046_CS301.txt",
+    "title": "Course Survey: Hands-On Semantic Search and FAISS Labs (CS301)",
+    "student_id": "STU-1046",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "TXT-010",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-010_STU-1051_CS301.txt",
+    "title": "Student Review: Transformer Embeddings Demystified Vocabulary Mismatch (CS301)",
+    "student_id": "STU-1051",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "TXT-011",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-011_STU-1056_CS301.txt",
+    "title": "Evaluation Note: Strong Balance Between BM25 Theory and Neural Search (CS301)",
+    "student_id": "STU-1056",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  },
+  {
+    "doc_id": "TXT-012",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-012_STU-1061_CS101.txt",
+    "title": "Advisor Meeting Note: Student Motivated to Improve GPA Through Tutoring (CS101)",
+    "student_id": "STU-1061",
+    "course_code": "CS101",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "TXT-013",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-013_STU-1066_DA102.txt",
+    "title": "Academic Support Note: Weekly Study Plan Reducing Probation Risk (DA102)",
+    "student_id": "STU-1066",
+    "course_code": "DA102",
+    "department": "Data Analytics",
+    "term": "Fall 2025",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "probation_advising"
+    ]
+  },
+  {
+    "doc_id": "TXT-014",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-014_STU-1071_IS412.txt",
+    "title": "Course Survey: Appreciation for Compassionate Extension Policy (IS412)",
+    "student_id": "STU-1071",
+    "course_code": "IS412",
+    "department": "Information Systems",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "deadline_extension"
+    ]
+  },
+  {
+    "doc_id": "TXT-015",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-015_STU-1076_SE402.txt",
+    "title": "Peer Observation: Morning Seminar Attendance Drops During Midterms (SE402)",
+    "student_id": "STU-1076",
+    "course_code": "SE402",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "chronic_absenteeism"
+    ]
+  },
+  {
+    "doc_id": "TXT-016",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-016_STU-1081_SE402.txt",
+    "title": "Capstone Feedback: Constructive Weekly Mentorship and Code Reviews (SE402)",
+    "student_id": "STU-1081",
+    "course_code": "SE402",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "TXT-017",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-017_STU-1086_SE402.txt",
+    "title": "Thesis Survey: Clear Rubric and Supportive Faculty Supervision (SE402)",
+    "student_id": "STU-1086",
+    "course_code": "SE402",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "capstone_mentorship"
+    ]
+  },
+  {
+    "doc_id": "TXT-018",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-018_STU-1091_SE208.txt",
+    "title": "Anonymous Survey: Classroom Projectors and Lab PCs Require Upgrade (SE208)",
+    "student_id": "STU-1091",
+    "course_code": "SE208",
+    "department": "Software Engineering",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "lab_infrastructure"
+    ]
+  },
+  {
+    "doc_id": "TXT-019",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-019_STU-1096_DA210.txt",
+    "title": "Student Comment: SQL Execution Plan Debugging Helped Internship Prep (DA210)",
+    "student_id": "STU-1096",
+    "course_code": "DA210",
+    "department": "Data Analytics",
+    "term": "Spring 2026",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "database_indexing"
+    ]
+  },
+  {
+    "doc_id": "TXT-020",
+    "doc_type": "Course Feedback",
+    "file_path": "data/unstructured/feedback_notes/TXT-020_STU-1101_CS301.txt",
+    "title": "Course Evaluation: Loved Comparing Boolean, TF-IDF, and Hybrid RRF (CS301)",
+    "student_id": "STU-1101",
+    "course_code": "CS301",
+    "department": "Computer Science",
+    "term": "Fall 2025",
+    "author": "Institutional Survey",
+    "topic_tags": [
+      "neural_retrieval"
+    ]
+  }
+]

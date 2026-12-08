@@ -1,0 +1,303 @@
+<?xml version='1.0' encoding='utf-8'?>
+<catalog institution="SmartEdU College" academic_year="2025-2026">
+  <course code="CS101" department="Computer Science">
+    <title>Foundations of Computer Science</title>
+    <instructor>Dr. Evelyn Harper</instructor>
+    <credits>15</credits>
+    <term>Fall 2025</term>
+    <prerequisites />
+    <learning_outcomes>
+      <outcome id="LO1">Design modular algorithms using structured control flow and recursion.</outcome>
+      <outcome id="LO2">Analyze time and space complexity using asymptotic notation.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="30%">Midterm Exam</component>
+      <component weight="40%">Programming Labs</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Introduces algorithmic problem solving, Python programming, recursion, and asymptotic complexity analysis.</syllabus_summary>
+  </course>
+  <course code="CS204" department="Computer Science">
+    <title>Data Structures and Algorithms</title>
+    <instructor>Prof. Samuel Chen</instructor>
+    <credits>15</credits>
+    <term>Spring 2026</term>
+    <prerequisites>
+      <prereq>CS101</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Implement balanced search trees, hash tables, and priority queues.</outcome>
+      <outcome id="LO2">Apply graph traversal and shortest-path algorithms to real datasets.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="45%">Coursework Project</component>
+      <component weight="25%">Midterm Exam</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Covers trees, heaps, hash maps, graph algorithms, and memory-efficient data organization.</syllabus_summary>
+  </course>
+  <course code="CS301" department="Computer Science">
+    <title>Information Retrieval and Search Engines</title>
+    <instructor>Dr. Evelyn Harper</instructor>
+    <credits>15</credits>
+    <term>Fall 2025</term>
+    <prerequisites>
+      <prereq>CS204</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Construct inverted indexes, TF-IDF vector spaces, and Okapi BM25 rankers.</outcome>
+      <outcome id="LO2">Evaluate retrieval effectiveness using MAP, MRR, and NDCG metrics.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="50%">IR Prototype Coursework</component>
+      <component weight="20%">Midterm Quiz</component>
+      <component weight="30%">Final Report</component>
+    </assessments>
+    <syllabus_summary>Examines Boolean retrieval, inverted indexing, BM25 ranking, dense semantic embeddings, and IR evaluation.</syllabus_summary>
+  </course>
+  <course code="CS405" department="Computer Science">
+    <title>Natural Language Processing</title>
+    <instructor>Dr. Nadia Al-Mansoor</instructor>
+    <credits>15</credits>
+    <term>Spring 2026</term>
+    <prerequisites>
+      <prereq>CS204</prereq>
+      <prereq>CS301</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Build transformer-based text classification and semantic similarity pipelines.</outcome>
+      <outcome id="LO2">Evaluate neural language models for domain-specific document retrieval.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="50%">Research Implementation</component>
+      <component weight="20%">Paper Critique</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Explores tokenization, pretrained language encoders, dense retrieval, and retrieval-augmented generation.</syllabus_summary>
+  </course>
+  <course code="DA102" department="Data Analytics">
+    <title>Statistical Foundations for Data Analytics</title>
+    <instructor>Prof. Gregory Vance</instructor>
+    <credits>15</credits>
+    <term>Fall 2025</term>
+    <prerequisites />
+    <learning_outcomes>
+      <outcome id="LO1">Apply probability distributions and hypothesis testing to academic datasets.</outcome>
+      <outcome id="LO2">Communicate statistical uncertainty through reproducible visualizations.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="40%">Lab Portfolio</component>
+      <component weight="30%">Midterm Exam</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Covers descriptive statistics, inferential testing, regression basics, and exploratory data analysis.</syllabus_summary>
+  </course>
+  <course code="DA210" department="Data Analytics">
+    <title>Database Systems and SQL Optimization</title>
+    <instructor>Dr. Clara Lindqvist</instructor>
+    <credits>15</credits>
+    <term>Spring 2026</term>
+    <prerequisites>
+      <prereq>DA102</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Normalize relational schemas to Third Normal Form and Boyce-Codd Normal Form.</outcome>
+      <outcome id="LO2">Optimize complex SQL queries using B-tree indexes and execution plans.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="45%">Database Design Project</component>
+      <component weight="25%">SQL Practical</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Focuses on relational modeling, ACID transactions, B-tree indexing, and query execution optimization.</syllabus_summary>
+  </course>
+  <course code="DA315" department="Data Analytics">
+    <title>Machine Learning and Pattern Recognition</title>
+    <instructor>Prof. Gregory Vance</instructor>
+    <credits>15</credits>
+    <term>Fall 2025</term>
+    <prerequisites>
+      <prereq>DA102</prereq>
+      <prereq>DA210</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Train and validate Naive Bayes, SVM, and ensemble classifiers with cross-validation.</outcome>
+      <outcome id="LO2">Diagnose bias-variance trade-offs using confusion matrices and ROC curves.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="50%">ML Benchmark Study</component>
+      <component weight="20%">Midterm Exam</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Covers supervised and unsupervised learning, Support Vector Machines, feature engineering, and model validation.</syllabus_summary>
+  </course>
+  <course code="DA420" department="Data Analytics">
+    <title>Big Data Engineering and Cloud Pipelines</title>
+    <instructor>Dr. Clara Lindqvist</instructor>
+    <credits>15</credits>
+    <term>Spring 2026</term>
+    <prerequisites>
+      <prereq>DA210</prereq>
+      <prereq>DA315</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Architect distributed ingestion pipelines for structured and unstructured records.</outcome>
+      <outcome id="LO2">Benchmark query latency and storage scalability across partitioned datasets.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="55%">Pipeline Capstone</component>
+      <component weight="15%">Technical Memo</component>
+      <component weight="30%">Final Presentation</component>
+    </assessments>
+    <syllabus_summary>Examines polyglot persistence, distributed indexing, ETL orchestration, and cloud analytics.</syllabus_summary>
+  </course>
+  <course code="IS105" department="Information Systems">
+    <title>Enterprise Information Systems</title>
+    <instructor>Dr. Marcus Sterling</instructor>
+    <credits>15</credits>
+    <term>Fall 2025</term>
+    <prerequisites />
+    <learning_outcomes>
+      <outcome id="LO1">Map organizational workflows to integrated student and enterprise databases.</outcome>
+      <outcome id="LO2">Assess data governance, privacy, and compliance risks in higher education.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="40%">Case Study Report</component>
+      <component weight="30%">Midterm Exam</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Introduces enterprise data architecture, workflow integration, and academic information governance.</syllabus_summary>
+  </course>
+  <course code="IS220" department="Information Systems">
+    <title>Semi-Structured Data and XML Technologies</title>
+    <instructor>Dr. Nadia Al-Mansoor</instructor>
+    <credits>15</credits>
+    <term>Spring 2026</term>
+    <prerequisites>
+      <prereq>IS105</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Model hierarchical academic catalogs using XML schemas and namespaces.</outcome>
+      <outcome id="LO2">Extract targeted elements and attributes using XPath expressions.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="45%">XML Retrieval Lab</component>
+      <component weight="25%">Schema Audit</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Covers XML document modeling, XPath querying, JSON-LD interoperability, and metadata standards.</syllabus_summary>
+  </course>
+  <course code="IS310" department="Information Systems">
+    <title>Knowledge Management and Digital Libraries</title>
+    <instructor>Dr. Marcus Sterling</instructor>
+    <credits>15</credits>
+    <term>Fall 2025</term>
+    <prerequisites>
+      <prereq>IS220</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Design taxonomy and metadata schemas for institutional document repositories.</outcome>
+      <outcome id="LO2">Evaluate faceted search interfaces for academic staff and students.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="50%">Repository Prototype</component>
+      <component weight="20%">Literature Review</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Explores institutional repositories, metadata curation, faceted navigation, and digital preservation.</syllabus_summary>
+  </course>
+  <course code="IS412" department="Information Systems">
+    <title>Information Governance and Academic Ethics</title>
+    <instructor>Dr. Marcus Sterling</instructor>
+    <credits>15</credits>
+    <term>Spring 2026</term>
+    <prerequisites>
+      <prereq>IS310</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Implement role-based access control and FERPA-aligned data retention policies.</outcome>
+      <outcome id="LO2">Audit automated decision systems for fairness and transparency.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="45%">Policy Audit</component>
+      <component weight="25%">Case Briefs</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Addresses data privacy, FERPA/GDPR compliance, audit logging, and ethical AI deployment.</syllabus_summary>
+  </course>
+  <course code="SE104" department="Software Engineering">
+    <title>Software Engineering Principles</title>
+    <instructor>Prof. Samuel Chen</instructor>
+    <credits>15</credits>
+    <term>Fall 2025</term>
+    <prerequisites />
+    <learning_outcomes>
+      <outcome id="LO1">Apply version control, modular design, and automated unit testing.</outcome>
+      <outcome id="LO2">Write clear technical specifications and API documentation.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="45%">Team Sprint</component>
+      <component weight="25%">Testing Lab</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Introduces software lifecycle models, requirements engineering, pytest testing, and maintainability.</syllabus_summary>
+  </course>
+  <course code="SE208" department="Software Engineering">
+    <title>Web APIs and Microservice Architecture</title>
+    <instructor>Dr. Clara Lindqvist</instructor>
+    <credits>15</credits>
+    <term>Spring 2026</term>
+    <prerequisites>
+      <prereq>SE104</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Build RESTful APIs using FastAPI with typed request and response schemas.</outcome>
+      <outcome id="LO2">Design resilient service boundaries and integration test suites.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="50%">API Service Project</component>
+      <component weight="20%">Design Review</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Covers REST API design, FastAPI, asynchronous I/O, OpenAPI documentation, and integration testing.</syllabus_summary>
+  </course>
+  <course code="SE306" department="Software Engineering">
+    <title>Human-Computer Interaction and Search UX</title>
+    <instructor>Prof. Samuel Chen</instructor>
+    <credits>15</credits>
+    <term>Fall 2025</term>
+    <prerequisites>
+      <prereq>SE208</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Design accessible search interfaces with query suggestions and snippet previews.</outcome>
+      <outcome id="LO2">Conduct usability evaluations of academic portal workflows.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="50%">UX Prototype</component>
+      <component weight="20%">Usability Study</component>
+      <component weight="30%">Final Exam</component>
+    </assessments>
+    <syllabus_summary>Focuses on search user experience, faceted filtering UI, accessibility, and empirical usability testing.</syllabus_summary>
+  </course>
+  <course code="SE402" department="Software Engineering">
+    <title>Senior Capstone Research Project</title>
+    <instructor>Dr. Evelyn Harper</instructor>
+    <credits>30</credits>
+    <term>Spring 2026</term>
+    <prerequisites>
+      <prereq>SE306</prereq>
+      <prereq>CS301</prereq>
+    </prerequisites>
+    <learning_outcomes>
+      <outcome id="LO1">Deliver an end-to-end evaluated software system addressing an institutional problem.</outcome>
+      <outcome id="LO2">Defend architectural trade-offs through technical writing and oral presentation.</outcome>
+    </learning_outcomes>
+    <assessments>
+      <component weight="50%">System Implementation</component>
+      <component weight="35%">Thesis Report</component>
+      <component weight="15%">Oral Defense</component>
+    </assessments>
+    <syllabus_summary>Culminating capstone integrating system architecture, empirical evaluation, and scholarly reporting.</syllabus_summary>
+  </course>
+</catalog>

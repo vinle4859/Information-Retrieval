@@ -1,0 +1,4329 @@
+{
+  "corpus_stats": {
+    "structured_students": 120,
+    "structured_courses_xml": 16,
+    "unstructured_total": 80,
+    "unstructured_by_type": {
+      "PDF Report": 20,
+      "Assignment": 20,
+      "Advising Email": 20,
+      "Course Feedback": 20
+    },
+    "boolean_index": {
+      "num_documents": 80,
+      "vocabulary_size": 806,
+      "total_postings": 4528,
+      "avg_postings_length": 5.62,
+      "total_indexed_tokens": 6429
+    },
+    "semantic_dimension": 384,
+    "department_summary": [
+      {
+        "department": "Computer Science",
+        "student_count": 30,
+        "mean_gpa": 2.88,
+        "probation_count": 4,
+        "deans_list_count": 5
+      },
+      {
+        "department": "Data Analytics",
+        "student_count": 30,
+        "mean_gpa": 2.88,
+        "probation_count": 4,
+        "deans_list_count": 5
+      },
+      {
+        "department": "Information Systems",
+        "student_count": 30,
+        "mean_gpa": 2.81,
+        "probation_count": 5,
+        "deans_list_count": 5
+      },
+      {
+        "department": "Software Engineering",
+        "student_count": 30,
+        "mean_gpa": 2.81,
+        "probation_count": 4,
+        "deans_list_count": 5
+      }
+    ],
+    "classifier_summary": {
+      "best_model": "Linear SVM",
+      "models": {
+        "Linear SVM": {
+          "accuracy": 0.9875,
+          "macro_f1": 0.9875
+        },
+        "Multinomial Naive Bayes": {
+          "accuracy": 0.9875,
+          "macro_f1": 0.9875
+        }
+      }
+    }
+  },
+  "structured_benchmark": {
+    "total_queries": 10,
+    "exact_match_rate": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "mean_latency_ms": 4.116,
+    "p95_latency_ms": 7.743,
+    "sql_mean_latency_ms": 5.839,
+    "xml_mean_latency_ms": 0.095
+  },
+  "unstructured_benchmark": {
+    "boolean": {
+      "p5": 0.8,
+      "p10": 0.65,
+      "r5": 0.3864,
+      "r10": 0.5878,
+      "f1_5": 0.5065,
+      "map": 0.6395,
+      "mrr": 1.0,
+      "ndcg5": 0.8882,
+      "ndcg10": 0.7957,
+      "mean_latency_ms": 1.43,
+      "p95_latency_ms": 3.197,
+      "pr_curve_11pt": [
+        1.0,
+        0.9167,
+        0.8106,
+        0.8106,
+        0.8095,
+        0.6429,
+        0.6429,
+        0.513,
+        0.4535,
+        0.2901,
+        0.244
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001"
+          ],
+          "ndcg5": 0.6062,
+          "map": 0.1429
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-006"
+          ],
+          "ndcg5": 0.6062,
+          "map": 0.0909
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.6
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-008",
+            "DOCX-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.4545
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-002",
+            "DOCX-004",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "EML-012",
+            "EML-014",
+            "PDF-006"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.827
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-014",
+            "TXT-017",
+            "DOCX-011"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9886
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-008",
+            "DOCX-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "DOCX-016"
+          ],
+          "ndcg5": 0.7227,
+          "map": 0.6259
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-007",
+            "EML-008",
+            "EML-010"
+          ],
+          "ndcg5": 0.7227,
+          "map": 0.3347
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-005",
+            "EML-001",
+            "EML-002"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8333
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-016",
+            "PDF-017",
+            "PDF-018"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.7764
+        }
+      ]
+    },
+    "tfidf": {
+      "p5": 0.9167,
+      "p10": 0.8167,
+      "r5": 0.4485,
+      "r10": 0.7644,
+      "f1_5": 0.5853,
+      "map": 0.8339,
+      "mrr": 1.0,
+      "ndcg5": 0.9378,
+      "ndcg10": 0.9045,
+      "mean_latency_ms": 2.683,
+      "p95_latency_ms": 4.499,
+      "pr_curve_11pt": [
+        1.0,
+        0.9792,
+        0.9653,
+        0.9599,
+        0.9599,
+        0.872,
+        0.8661,
+        0.8396,
+        0.7421,
+        0.6074,
+        0.5401
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001",
+            "EML-001",
+            "PDF-005"
+          ],
+          "ndcg5": 0.8725,
+          "map": 0.7552
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-006",
+            "PDF-019",
+            "DOCX-008"
+          ],
+          "ndcg5": 0.8725,
+          "map": 0.8543
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-008",
+            "DOCX-018",
+            "TXT-011"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-004",
+            "DOCX-002",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-006",
+            "PDF-009",
+            "EML-012"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8965
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "EML-016",
+            "TXT-017",
+            "PDF-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9589
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-007",
+            "DOCX-020",
+            "DOCX-006"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "EML-020"
+          ],
+          "ndcg5": 0.7227,
+          "map": 0.6259
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-008",
+            "EML-003",
+            "EML-010"
+          ],
+          "ndcg5": 0.786,
+          "map": 0.3332
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-005",
+            "EML-002",
+            "EML-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8333
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "TXT-004",
+            "PDF-016",
+            "TXT-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.749
+        }
+      ]
+    },
+    "bm25": {
+      "p5": 0.9333,
+      "p10": 0.8417,
+      "r5": 0.4561,
+      "r10": 0.7867,
+      "f1_5": 0.5958,
+      "map": 0.8642,
+      "mrr": 1.0,
+      "ndcg5": 0.9563,
+      "ndcg10": 0.9238,
+      "mean_latency_ms": 2.914,
+      "p95_latency_ms": 7.223,
+      "pr_curve_11pt": [
+        1.0,
+        1.0,
+        0.9896,
+        0.9757,
+        0.9669,
+        0.879,
+        0.879,
+        0.8717,
+        0.796,
+        0.6291,
+        0.5471
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001",
+            "PDF-005",
+            "EML-001"
+          ],
+          "ndcg5": 0.899,
+          "map": 0.8242
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-008",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-008",
+            "DOCX-018",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-004",
+            "DOCX-002",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-006",
+            "EML-012",
+            "EML-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.929
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-020",
+            "TXT-017",
+            "DOCX-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9945
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-007",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "EML-020"
+          ],
+          "ndcg5": 0.7227,
+          "map": 0.6259
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-008",
+            "EML-010",
+            "EML-007"
+          ],
+          "ndcg5": 0.8539,
+          "map": 0.3744
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-005",
+            "EML-002",
+            "EML-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8333
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-016",
+            "TXT-004",
+            "TXT-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.7889
+        }
+      ]
+    },
+    "semantic": {
+      "p5": 0.95,
+      "p10": 0.8333,
+      "r5": 0.4727,
+      "r10": 0.7829,
+      "f1_5": 0.6121,
+      "map": 0.9221,
+      "mrr": 0.9583,
+      "ndcg5": 0.9357,
+      "ndcg10": 0.9084,
+      "mean_latency_ms": 16.76,
+      "p95_latency_ms": 21.514,
+      "pr_curve_11pt": [
+        0.9722,
+        0.9722,
+        0.9389,
+        0.9389,
+        0.9333,
+        0.9333,
+        0.9333,
+        0.9258,
+        0.9222,
+        0.8416,
+        0.8266
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001",
+            "PDF-005",
+            "PDF-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9683
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "EML-001",
+            "TXT-009",
+            "TXT-010"
+          ],
+          "ndcg5": 0.2285,
+          "map": 0.2646
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "TXT-007",
+            "TXT-019"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-008",
+            "TXT-011",
+            "TXT-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-002",
+            "DOCX-004",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "EML-015",
+            "PDF-006",
+            "EML-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9982
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-020",
+            "TXT-016",
+            "EML-016"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9599
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-018",
+            "DOCX-006",
+            "DOCX-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "DOCX-016"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-008",
+            "EML-007",
+            "EML-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9781
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-001",
+            "EML-005",
+            "EML-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8958
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "TXT-002",
+            "PDF-017",
+            "TXT-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        }
+      ]
+    },
+    "hybrid": {
+      "p5": 0.9667,
+      "p10": 0.8583,
+      "r5": 0.4759,
+      "r10": 0.8069,
+      "f1_5": 0.6191,
+      "map": 0.9274,
+      "mrr": 1.0,
+      "ndcg5": 0.9719,
+      "ndcg10": 0.9391,
+      "mean_latency_ms": 16.214,
+      "p95_latency_ms": 19.364,
+      "pr_curve_11pt": [
+        1.0,
+        1.0,
+        1.0,
+        0.9639,
+        0.962,
+        0.9503,
+        0.9503,
+        0.9466,
+        0.9281,
+        0.7959,
+        0.7388
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001",
+            "PDF-005",
+            "EML-001"
+          ],
+          "ndcg5": 0.899,
+          "map": 0.8598
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "TXT-009",
+            "DOCX-006",
+            "TXT-010"
+          ],
+          "ndcg5": 0.7638,
+          "map": 0.8099
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-008",
+            "DOCX-018",
+            "TXT-011"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-004",
+            "DOCX-002",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-006",
+            "EML-014",
+            "EML-015"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9729
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-020",
+            "TXT-017",
+            "EML-017"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9886
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-007",
+            "DOCX-018"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "EML-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9325
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-008",
+            "EML-010",
+            "EML-007"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8233
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-005",
+            "EML-001",
+            "EML-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8533
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-016",
+            "TXT-004",
+            "TXT-002"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8883
+        }
+      ]
+    }
+  },
+  "unstructured_by_subtype": {
+    "Exact/Keyword": {
+      "boolean": {
+        "p5": 0.6,
+        "p10": 0.325,
+        "r5": 0.2971,
+        "r10": 0.3221,
+        "f1_5": 0.3958,
+        "map": 0.3221,
+        "mrr": 1.0,
+        "ndcg5": 0.8031,
+        "ndcg10": 0.5917,
+        "mean_latency_ms": 0.334,
+        "p95_latency_ms": 0.625,
+        "pr_curve_11pt": [
+          1.0,
+          0.75,
+          0.5,
+          0.5,
+          0.5,
+          0.25,
+          0.25,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "per_query": [
+          {
+            "query_id": "U1",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "PDF-001"
+            ],
+            "ndcg5": 0.6062,
+            "map": 0.1429
+          },
+          {
+            "query_id": "U2",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-006"
+            ],
+            "ndcg5": 0.6062,
+            "map": 0.0909
+          },
+          {
+            "query_id": "U3",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-001",
+              "DOCX-002",
+              "DOCX-003"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.6
+          },
+          {
+            "query_id": "U4",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-006",
+              "DOCX-008",
+              "DOCX-010"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.4545
+          }
+        ]
+      },
+      "tfidf": {
+        "p5": 0.9,
+        "p10": 0.875,
+        "r5": 0.4724,
+        "r10": 0.8961,
+        "f1_5": 0.6146,
+        "map": 0.9024,
+        "mrr": 1.0,
+        "ndcg5": 0.9362,
+        "ndcg10": 0.946,
+        "mean_latency_ms": 3.342,
+        "p95_latency_ms": 5.144,
+        "pr_curve_11pt": [
+          1.0,
+          0.9792,
+          0.9375,
+          0.9375,
+          0.9375,
+          0.9375,
+          0.9375,
+          0.9375,
+          0.8883,
+          0.8883,
+          0.8883
+        ],
+        "per_query": [
+          {
+            "query_id": "U1",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "PDF-001",
+              "EML-001",
+              "PDF-005"
+            ],
+            "ndcg5": 0.8725,
+            "map": 0.7552
+          },
+          {
+            "query_id": "U2",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-006",
+              "PDF-019",
+              "DOCX-008"
+            ],
+            "ndcg5": 0.8725,
+            "map": 0.8543
+          },
+          {
+            "query_id": "U3",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-001",
+              "DOCX-002",
+              "DOCX-004"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U4",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-008",
+              "DOCX-018",
+              "TXT-011"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      },
+      "bm25": {
+        "p5": 0.95,
+        "p10": 0.9,
+        "r5": 0.4951,
+        "r10": 0.9188,
+        "f1_5": 0.6458,
+        "map": 0.9561,
+        "mrr": 1.0,
+        "ndcg5": 0.9747,
+        "ndcg10": 0.977,
+        "mean_latency_ms": 1.064,
+        "p95_latency_ms": 2.128,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          1.0,
+          0.9583,
+          0.9583,
+          0.9583,
+          0.9583,
+          0.9583,
+          0.9375,
+          0.9091,
+          0.9091
+        ],
+        "per_query": [
+          {
+            "query_id": "U1",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "PDF-001",
+              "PDF-005",
+              "EML-001"
+            ],
+            "ndcg5": 0.899,
+            "map": 0.8242
+          },
+          {
+            "query_id": "U2",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-006",
+              "DOCX-008",
+              "DOCX-020"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U3",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-001",
+              "DOCX-002",
+              "DOCX-004"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U4",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-008",
+              "DOCX-018",
+              "DOCX-020"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      },
+      "semantic": {
+        "p5": 0.85,
+        "p10": 0.725,
+        "r5": 0.4627,
+        "r10": 0.7727,
+        "f1_5": 0.5938,
+        "map": 0.8082,
+        "mrr": 0.875,
+        "ndcg5": 0.8071,
+        "ndcg10": 0.7918,
+        "mean_latency_ms": 16.363,
+        "p95_latency_ms": 19.791,
+        "pr_curve_11pt": [
+          0.9167,
+          0.9167,
+          0.8167,
+          0.8167,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.7444,
+          0.7444
+        ],
+        "per_query": [
+          {
+            "query_id": "U1",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "PDF-001",
+              "PDF-005",
+              "PDF-003"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9683
+          },
+          {
+            "query_id": "U2",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "EML-001",
+              "TXT-009",
+              "TXT-010"
+            ],
+            "ndcg5": 0.2285,
+            "map": 0.2646
+          },
+          {
+            "query_id": "U3",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-001",
+              "TXT-007",
+              "TXT-019"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U4",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-008",
+              "TXT-011",
+              "TXT-010"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      },
+      "hybrid": {
+        "p5": 0.9,
+        "p10": 0.85,
+        "r5": 0.4724,
+        "r10": 0.8864,
+        "f1_5": 0.6146,
+        "map": 0.9174,
+        "mrr": 1.0,
+        "ndcg5": 0.9157,
+        "ndcg10": 0.9219,
+        "mean_latency_ms": 16.424,
+        "p95_latency_ms": 20.258,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          1.0,
+          0.9143,
+          0.9087,
+          0.9087,
+          0.9087,
+          0.8976,
+          0.8976,
+          0.8778,
+          0.8778
+        ],
+        "per_query": [
+          {
+            "query_id": "U1",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "PDF-001",
+              "PDF-005",
+              "EML-001"
+            ],
+            "ndcg5": 0.899,
+            "map": 0.8598
+          },
+          {
+            "query_id": "U2",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "TXT-009",
+              "DOCX-006",
+              "TXT-010"
+            ],
+            "ndcg5": 0.7638,
+            "map": 0.8099
+          },
+          {
+            "query_id": "U3",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-001",
+              "DOCX-002",
+              "DOCX-003"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U4",
+            "subtype": "Exact/Keyword",
+            "top_3_ids": [
+              "DOCX-008",
+              "DOCX-018",
+              "TXT-011"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      }
+    },
+    "Topical": {
+      "boolean": {
+        "p5": 1.0,
+        "p10": 1.0,
+        "r5": 0.3891,
+        "r10": 0.7783,
+        "f1_5": 0.5511,
+        "map": 0.9539,
+        "mrr": 1.0,
+        "ndcg5": 1.0,
+        "ndcg10": 0.9774,
+        "mean_latency_ms": 2.656,
+        "p95_latency_ms": 3.223,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8882,
+          0.8882,
+          0.8703,
+          0.7321
+        ],
+        "per_query": [
+          {
+            "query_id": "U5",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-002",
+              "DOCX-004",
+              "DOCX-005"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U6",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "EML-012",
+              "EML-014",
+              "PDF-006"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.827
+          },
+          {
+            "query_id": "U7",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-014",
+              "TXT-017",
+              "DOCX-011"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9886
+          },
+          {
+            "query_id": "U8",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-006",
+              "DOCX-008",
+              "DOCX-010"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      },
+      "tfidf": {
+        "p5": 1.0,
+        "p10": 0.975,
+        "r5": 0.3891,
+        "r10": 0.759,
+        "f1_5": 0.5511,
+        "map": 0.9639,
+        "mrr": 1.0,
+        "ndcg5": 1.0,
+        "ndcg10": 0.9826,
+        "mean_latency_ms": 3.409,
+        "p95_latency_ms": 5.103,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9821,
+          0.9341,
+          0.9341,
+          0.9341,
+          0.7321
+        ],
+        "per_query": [
+          {
+            "query_id": "U5",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-004",
+              "DOCX-002",
+              "DOCX-005"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U6",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "PDF-006",
+              "PDF-009",
+              "EML-012"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.8965
+          },
+          {
+            "query_id": "U7",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "EML-016",
+              "TXT-017",
+              "PDF-020"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9589
+          },
+          {
+            "query_id": "U8",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-007",
+              "DOCX-020",
+              "DOCX-006"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      },
+      "bm25": {
+        "p5": 1.0,
+        "p10": 1.0,
+        "r5": 0.3891,
+        "r10": 0.7783,
+        "f1_5": 0.5511,
+        "map": 0.9809,
+        "mrr": 1.0,
+        "ndcg5": 1.0,
+        "ndcg10": 0.9784,
+        "mean_latency_ms": 2.474,
+        "p95_latency_ms": 3.051,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9783,
+          0.9783,
+          0.9783,
+          0.7321
+        ],
+        "per_query": [
+          {
+            "query_id": "U5",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-004",
+              "DOCX-002",
+              "DOCX-005"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U6",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "PDF-006",
+              "EML-012",
+              "EML-014"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.929
+          },
+          {
+            "query_id": "U7",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "PDF-020",
+              "TXT-017",
+              "DOCX-014"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9945
+          },
+          {
+            "query_id": "U8",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-006",
+              "DOCX-007",
+              "DOCX-020"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      },
+      "semantic": {
+        "p5": 1.0,
+        "p10": 0.975,
+        "r5": 0.3891,
+        "r10": 0.759,
+        "f1_5": 0.5511,
+        "map": 0.9895,
+        "mrr": 1.0,
+        "ndcg5": 1.0,
+        "ndcg10": 0.9604,
+        "mean_latency_ms": 15.599,
+        "p95_latency_ms": 18.323,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9773,
+          0.9667,
+          0.9667,
+          0.9563
+        ],
+        "per_query": [
+          {
+            "query_id": "U5",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-002",
+              "DOCX-004",
+              "DOCX-005"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U6",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "EML-015",
+              "PDF-006",
+              "EML-014"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9982
+          },
+          {
+            "query_id": "U7",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "PDF-020",
+              "TXT-016",
+              "EML-016"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9599
+          },
+          {
+            "query_id": "U8",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-018",
+              "DOCX-006",
+              "DOCX-010"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      },
+      "hybrid": {
+        "p5": 1.0,
+        "p10": 1.0,
+        "r5": 0.3891,
+        "r10": 0.7783,
+        "f1_5": 0.5511,
+        "map": 0.9904,
+        "mrr": 1.0,
+        "ndcg5": 1.0,
+        "ndcg10": 0.9784,
+        "mean_latency_ms": 17.345,
+        "p95_latency_ms": 22.72,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9821,
+          0.8264
+        ],
+        "per_query": [
+          {
+            "query_id": "U5",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-004",
+              "DOCX-002",
+              "DOCX-005"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U6",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "PDF-006",
+              "EML-014",
+              "EML-015"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9729
+          },
+          {
+            "query_id": "U7",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "PDF-020",
+              "TXT-017",
+              "EML-017"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9886
+          },
+          {
+            "query_id": "U8",
+            "subtype": "Topical",
+            "top_3_ids": [
+              "DOCX-006",
+              "DOCX-007",
+              "DOCX-018"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      }
+    },
+    "Semantic/Paraphrased": {
+      "boolean": {
+        "p5": 0.8,
+        "p10": 0.625,
+        "r5": 0.4731,
+        "r10": 0.663,
+        "f1_5": 0.5725,
+        "map": 0.6426,
+        "mrr": 1.0,
+        "ndcg5": 0.8614,
+        "ndcg10": 0.818,
+        "mean_latency_ms": 1.402,
+        "p95_latency_ms": 3.174,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          0.9318,
+          0.9318,
+          0.9286,
+          0.6786,
+          0.6786,
+          0.6508,
+          0.4722,
+          0.0,
+          0.0
+        ],
+        "per_query": [
+          {
+            "query_id": "U9",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "PDF-003",
+              "PDF-005",
+              "DOCX-016"
+            ],
+            "ndcg5": 0.7227,
+            "map": 0.6259
+          },
+          {
+            "query_id": "U10",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-007",
+              "EML-008",
+              "EML-010"
+            ],
+            "ndcg5": 0.7227,
+            "map": 0.3347
+          },
+          {
+            "query_id": "U11",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-005",
+              "EML-001",
+              "EML-002"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.8333
+          },
+          {
+            "query_id": "U12",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "PDF-016",
+              "PDF-017",
+              "PDF-018"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.7764
+          }
+        ]
+      },
+      "tfidf": {
+        "p5": 0.85,
+        "p10": 0.6,
+        "r5": 0.484,
+        "r10": 0.638,
+        "f1_5": 0.5904,
+        "map": 0.6354,
+        "mrr": 1.0,
+        "ndcg5": 0.8772,
+        "ndcg10": 0.785,
+        "mean_latency_ms": 2.465,
+        "p95_latency_ms": 4.692,
+        "pr_curve_11pt": [
+          1.0,
+          0.9583,
+          0.9583,
+          0.9423,
+          0.9423,
+          0.6786,
+          0.6786,
+          0.6473,
+          0.4038,
+          0.0,
+          0.0
+        ],
+        "per_query": [
+          {
+            "query_id": "U9",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "PDF-003",
+              "PDF-005",
+              "EML-020"
+            ],
+            "ndcg5": 0.7227,
+            "map": 0.6259
+          },
+          {
+            "query_id": "U10",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-008",
+              "EML-003",
+              "EML-010"
+            ],
+            "ndcg5": 0.786,
+            "map": 0.3332
+          },
+          {
+            "query_id": "U11",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-005",
+              "EML-002",
+              "EML-001"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.8333
+          },
+          {
+            "query_id": "U12",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "TXT-004",
+              "PDF-016",
+              "TXT-001"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.749
+          }
+        ]
+      },
+      "bm25": {
+        "p5": 0.85,
+        "p10": 0.625,
+        "r5": 0.484,
+        "r10": 0.663,
+        "f1_5": 0.5904,
+        "map": 0.6556,
+        "mrr": 1.0,
+        "ndcg5": 0.8942,
+        "ndcg10": 0.8159,
+        "mean_latency_ms": 1.659,
+        "p95_latency_ms": 3.646,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          0.9688,
+          0.9688,
+          0.9423,
+          0.6786,
+          0.6786,
+          0.6786,
+          0.4722,
+          0.0,
+          0.0
+        ],
+        "per_query": [
+          {
+            "query_id": "U9",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "PDF-003",
+              "PDF-005",
+              "EML-020"
+            ],
+            "ndcg5": 0.7227,
+            "map": 0.6259
+          },
+          {
+            "query_id": "U10",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-008",
+              "EML-010",
+              "EML-007"
+            ],
+            "ndcg5": 0.8539,
+            "map": 0.3744
+          },
+          {
+            "query_id": "U11",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-005",
+              "EML-002",
+              "EML-003"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.8333
+          },
+          {
+            "query_id": "U12",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "PDF-016",
+              "TXT-004",
+              "TXT-001"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.7889
+          }
+        ]
+      },
+      "semantic": {
+        "p5": 1.0,
+        "p10": 0.8,
+        "r5": 0.5663,
+        "r10": 0.817,
+        "f1_5": 0.6916,
+        "map": 0.9685,
+        "mrr": 1.0,
+        "ndcg5": 1.0,
+        "ndcg10": 0.9731,
+        "mean_latency_ms": 22.417,
+        "p95_latency_ms": 26.105,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.8137,
+          0.7792
+        ],
+        "per_query": [
+          {
+            "query_id": "U9",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "PDF-003",
+              "PDF-005",
+              "DOCX-016"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          },
+          {
+            "query_id": "U10",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-008",
+              "EML-007",
+              "EML-010"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9781
+          },
+          {
+            "query_id": "U11",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-001",
+              "EML-005",
+              "EML-003"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.8958
+          },
+          {
+            "query_id": "U12",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "TXT-002",
+              "PDF-017",
+              "TXT-003"
+            ],
+            "ndcg5": 1.0,
+            "map": 1.0
+          }
+        ]
+      },
+      "hybrid": {
+        "p5": 1.0,
+        "p10": 0.725,
+        "r5": 0.5663,
+        "r10": 0.7562,
+        "f1_5": 0.6916,
+        "map": 0.8744,
+        "mrr": 1.0,
+        "ndcg5": 1.0,
+        "ndcg10": 0.9172,
+        "mean_latency_ms": 19.653,
+        "p95_latency_ms": 22.362,
+        "pr_curve_11pt": [
+          1.0,
+          1.0,
+          1.0,
+          0.9773,
+          0.9773,
+          0.9423,
+          0.9423,
+          0.9423,
+          0.8868,
+          0.5277,
+          0.5123
+        ],
+        "per_query": [
+          {
+            "query_id": "U9",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "PDF-003",
+              "PDF-005",
+              "EML-020"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.9325
+          },
+          {
+            "query_id": "U10",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-008",
+              "EML-010",
+              "EML-007"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.8233
+          },
+          {
+            "query_id": "U11",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "EML-005",
+              "EML-001",
+              "EML-003"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.8533
+          },
+          {
+            "query_id": "U12",
+            "subtype": "Semantic/Paraphrased",
+            "top_3_ids": [
+              "PDF-016",
+              "TXT-004",
+              "TXT-002"
+            ],
+            "ndcg5": 1.0,
+            "map": 0.8883
+          }
+        ]
+      }
+    }
+  },
+  "cross_modal_hybrid_benchmark": {
+    "boolean": {
+      "p5": 0.8,
+      "p10": 0.4875,
+      "r5": 0.5937,
+      "r10": 0.6989,
+      "f1_5": 0.669,
+      "map": 0.7458,
+      "mrr": 1.0,
+      "ndcg5": 0.8205,
+      "ndcg10": 0.7542,
+      "mean_latency_ms": 1.368,
+      "p95_latency_ms": 3.219,
+      "pr_curve_11pt": [
+        1.0,
+        0.875,
+        0.875,
+        0.8281,
+        0.8281,
+        0.8281,
+        0.7578,
+        0.6328,
+        0.6328,
+        0.6019,
+        0.6019
+      ],
+      "per_query": [
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-006",
+            "PDF-008",
+            "PDF-014"
+          ],
+          "ndcg5": 0.5531,
+          "map": 0.6023
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-009"
+          ],
+          "ndcg5": 0.3392,
+          "map": 0.0909
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.6
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-014",
+            "TXT-017",
+            "DOCX-011"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-002",
+            "PDF-003",
+            "PDF-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-003",
+            "EML-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-001",
+            "TXT-002",
+            "TXT-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-010",
+            "EML-012",
+            "EML-015"
+          ],
+          "ndcg5": 0.6719,
+          "map": 0.6731
+        }
+      ]
+    },
+    "tfidf": {
+      "p5": 0.925,
+      "p10": 0.725,
+      "r5": 0.6391,
+      "r10": 0.9355,
+      "f1_5": 0.7398,
+      "map": 0.9349,
+      "mrr": 1.0,
+      "ndcg5": 0.9072,
+      "ndcg10": 0.9342,
+      "mean_latency_ms": 2.275,
+      "p95_latency_ms": 2.86,
+      "pr_curve_11pt": [
+        1.0,
+        1.0,
+        0.975,
+        0.975,
+        0.9594,
+        0.9594,
+        0.9531,
+        0.9531,
+        0.924,
+        0.8245,
+        0.8115
+      ],
+      "per_query": [
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-006",
+            "EML-011",
+            "PDF-008"
+          ],
+          "ndcg5": 0.8539,
+          "map": 0.8313
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-011",
+            "DOCX-009",
+            "TXT-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-006",
+            "TXT-007",
+            "TXT-008"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-016",
+            "TXT-017",
+            "DOCX-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9861
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-001",
+            "PDF-002",
+            "PDF-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-005",
+            "EML-003"
+          ],
+          "ndcg5": 0.8688,
+          "map": 0.9667
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-001",
+            "TXT-004",
+            "TXT-002"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-014",
+            "TXT-018",
+            "EML-012"
+          ],
+          "ndcg5": 0.5349,
+          "map": 0.6953
+        }
+      ]
+    },
+    "bm25": {
+      "p5": 0.95,
+      "p10": 0.725,
+      "r5": 0.6641,
+      "r10": 0.9355,
+      "f1_5": 0.7648,
+      "map": 0.9351,
+      "mrr": 1.0,
+      "ndcg5": 0.9271,
+      "ndcg10": 0.9335,
+      "mean_latency_ms": 1.411,
+      "p95_latency_ms": 2.378,
+      "pr_curve_11pt": [
+        1.0,
+        1.0,
+        0.9665,
+        0.9665,
+        0.9665,
+        0.9665,
+        0.9665,
+        0.9665,
+        0.9208,
+        0.8468,
+        0.8468
+      ],
+      "per_query": [
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-006",
+            "PDF-014",
+            "PDF-008"
+          ],
+          "ndcg5": 0.786,
+          "map": 0.7466
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-009",
+            "TXT-011",
+            "TXT-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-006",
+            "DOCX-001",
+            "TXT-007"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-016",
+            "TXT-017",
+            "DOCX-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-002",
+            "PDF-001",
+            "PDF-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-003",
+            "EML-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-002",
+            "TXT-001",
+            "TXT-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-014",
+            "TXT-018",
+            "EML-012"
+          ],
+          "ndcg5": 0.6308,
+          "map": 0.7339
+        }
+      ]
+    },
+    "semantic": {
+      "p5": 0.95,
+      "p10": 0.725,
+      "r5": 0.6516,
+      "r10": 0.9324,
+      "f1_5": 0.7565,
+      "map": 0.9475,
+      "mrr": 1.0,
+      "ndcg5": 0.9119,
+      "ndcg10": 0.9262,
+      "mean_latency_ms": 11.423,
+      "p95_latency_ms": 13.471,
+      "pr_curve_11pt": [
+        1.0,
+        1.0,
+        1.0,
+        0.9792,
+        0.9792,
+        0.9792,
+        0.9792,
+        0.9531,
+        0.9229,
+        0.8357,
+        0.8301
+      ],
+      "per_query": [
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-015",
+            "PDF-006",
+            "PDF-009"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8831
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-009",
+            "DOCX-010",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-006",
+            "TXT-007",
+            "TXT-019"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-017",
+            "TXT-016",
+            "TXT-015"
+          ],
+          "ndcg5": 0.8304,
+          "map": 0.786
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-002",
+            "PDF-003",
+            "PDF-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-005",
+            "EML-003"
+          ],
+          "ndcg5": 0.8688,
+          "map": 0.925
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-002",
+            "TXT-018",
+            "TXT-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-015",
+            "PDF-006",
+            "EML-010"
+          ],
+          "ndcg5": 0.5959,
+          "map": 0.9861
+        }
+      ]
+    },
+    "hybrid": {
+      "p5": 0.975,
+      "p10": 0.725,
+      "r5": 0.6672,
+      "r10": 0.9355,
+      "f1_5": 0.7757,
+      "map": 0.9604,
+      "mrr": 1.0,
+      "ndcg5": 0.9393,
+      "ndcg10": 0.9356,
+      "mean_latency_ms": 12.558,
+      "p95_latency_ms": 14.36,
+      "pr_curve_11pt": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9821,
+        0.9722,
+        0.9347,
+        0.8277,
+        0.8106
+      ],
+      "per_query": [
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-006",
+            "EML-015",
+            "PDF-008"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.861
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-009",
+            "TXT-011",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-006",
+            "TXT-007",
+            "DOCX-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-016",
+            "TXT-017",
+            "DOCX-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9594
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-002",
+            "PDF-001",
+            "PDF-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-003",
+            "EML-005"
+          ],
+          "ndcg5": 0.8688,
+          "map": 0.9667
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-002",
+            "TXT-004",
+            "TXT-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-015",
+            "PDF-014",
+            "EML-010"
+          ],
+          "ndcg5": 0.6455,
+          "map": 0.8964
+        }
+      ]
+    }
+  },
+  "combined_unstructured_and_hybrid": {
+    "boolean": {
+      "p5": 0.8,
+      "p10": 0.585,
+      "r5": 0.4693,
+      "r10": 0.6322,
+      "f1_5": 0.5715,
+      "map": 0.682,
+      "mrr": 1.0,
+      "ndcg5": 0.8611,
+      "ndcg10": 0.7791,
+      "mean_latency_ms": 1.548,
+      "p95_latency_ms": 3.981,
+      "pr_curve_11pt": [
+        1.0,
+        0.9,
+        0.8364,
+        0.8176,
+        0.817,
+        0.717,
+        0.6888,
+        0.5609,
+        0.5252,
+        0.4148,
+        0.3872
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001"
+          ],
+          "ndcg5": 0.6062,
+          "map": 0.1429
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-006"
+          ],
+          "ndcg5": 0.6062,
+          "map": 0.0909
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.6
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-008",
+            "DOCX-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.4545
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-002",
+            "DOCX-004",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "EML-012",
+            "EML-014",
+            "PDF-006"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.827
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-014",
+            "TXT-017",
+            "DOCX-011"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9886
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-008",
+            "DOCX-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "DOCX-016"
+          ],
+          "ndcg5": 0.7227,
+          "map": 0.6259
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-007",
+            "EML-008",
+            "EML-010"
+          ],
+          "ndcg5": 0.7227,
+          "map": 0.3347
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-005",
+            "EML-001",
+            "EML-002"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8333
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-016",
+            "PDF-017",
+            "PDF-018"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.7764
+        },
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-006",
+            "PDF-008",
+            "PDF-014"
+          ],
+          "ndcg5": 0.5531,
+          "map": 0.6023
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-009"
+          ],
+          "ndcg5": 0.3392,
+          "map": 0.0909
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.6
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-014",
+            "TXT-017",
+            "DOCX-011"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-002",
+            "PDF-003",
+            "PDF-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-003",
+            "EML-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-001",
+            "TXT-002",
+            "TXT-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-010",
+            "EML-012",
+            "EML-015"
+          ],
+          "ndcg5": 0.6719,
+          "map": 0.6731
+        }
+      ]
+    },
+    "tfidf": {
+      "p5": 0.92,
+      "p10": 0.78,
+      "r5": 0.5247,
+      "r10": 0.8328,
+      "f1_5": 0.6471,
+      "map": 0.8743,
+      "mrr": 1.0,
+      "ndcg5": 0.9256,
+      "ndcg10": 0.9164,
+      "mean_latency_ms": 2.389,
+      "p95_latency_ms": 3.759,
+      "pr_curve_11pt": [
+        1.0,
+        0.9875,
+        0.9692,
+        0.966,
+        0.9597,
+        0.907,
+        0.9009,
+        0.885,
+        0.8148,
+        0.6943,
+        0.6487
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001",
+            "EML-001",
+            "PDF-005"
+          ],
+          "ndcg5": 0.8725,
+          "map": 0.7552
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-006",
+            "PDF-019",
+            "DOCX-008"
+          ],
+          "ndcg5": 0.8725,
+          "map": 0.8543
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-008",
+            "DOCX-018",
+            "TXT-011"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-004",
+            "DOCX-002",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-006",
+            "PDF-009",
+            "EML-012"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8965
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "EML-016",
+            "TXT-017",
+            "PDF-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9589
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-007",
+            "DOCX-020",
+            "DOCX-006"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "EML-020"
+          ],
+          "ndcg5": 0.7227,
+          "map": 0.6259
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-008",
+            "EML-003",
+            "EML-010"
+          ],
+          "ndcg5": 0.786,
+          "map": 0.3332
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-005",
+            "EML-002",
+            "EML-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8333
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "TXT-004",
+            "PDF-016",
+            "TXT-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.749
+        },
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-006",
+            "EML-011",
+            "PDF-008"
+          ],
+          "ndcg5": 0.8539,
+          "map": 0.8313
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-011",
+            "DOCX-009",
+            "TXT-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-006",
+            "TXT-007",
+            "TXT-008"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-016",
+            "TXT-017",
+            "DOCX-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9861
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-001",
+            "PDF-002",
+            "PDF-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-005",
+            "EML-003"
+          ],
+          "ndcg5": 0.8688,
+          "map": 0.9667
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-001",
+            "TXT-004",
+            "TXT-002"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-014",
+            "TXT-018",
+            "EML-012"
+          ],
+          "ndcg5": 0.5349,
+          "map": 0.6953
+        }
+      ]
+    },
+    "bm25": {
+      "p5": 0.94,
+      "p10": 0.795,
+      "r5": 0.5393,
+      "r10": 0.8462,
+      "f1_5": 0.6634,
+      "map": 0.8925,
+      "mrr": 1.0,
+      "ndcg5": 0.9446,
+      "ndcg10": 0.9276,
+      "mean_latency_ms": 1.549,
+      "p95_latency_ms": 3.01,
+      "pr_curve_11pt": [
+        1.0,
+        1.0,
+        0.9804,
+        0.972,
+        0.9667,
+        0.914,
+        0.914,
+        0.9096,
+        0.8459,
+        0.7162,
+        0.667
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001",
+            "PDF-005",
+            "EML-001"
+          ],
+          "ndcg5": 0.899,
+          "map": 0.8242
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-008",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-008",
+            "DOCX-018",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-004",
+            "DOCX-002",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-006",
+            "EML-012",
+            "EML-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.929
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-020",
+            "TXT-017",
+            "DOCX-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9945
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-007",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "EML-020"
+          ],
+          "ndcg5": 0.7227,
+          "map": 0.6259
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-008",
+            "EML-010",
+            "EML-007"
+          ],
+          "ndcg5": 0.8539,
+          "map": 0.3744
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-005",
+            "EML-002",
+            "EML-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8333
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-016",
+            "TXT-004",
+            "TXT-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.7889
+        },
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-006",
+            "PDF-014",
+            "PDF-008"
+          ],
+          "ndcg5": 0.786,
+          "map": 0.7466
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-009",
+            "TXT-011",
+            "TXT-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-006",
+            "DOCX-001",
+            "TXT-007"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-016",
+            "TXT-017",
+            "DOCX-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-002",
+            "PDF-001",
+            "PDF-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-003",
+            "EML-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-002",
+            "TXT-001",
+            "TXT-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-014",
+            "TXT-018",
+            "EML-012"
+          ],
+          "ndcg5": 0.6308,
+          "map": 0.7339
+        }
+      ]
+    },
+    "semantic": {
+      "p5": 0.95,
+      "p10": 0.79,
+      "r5": 0.5443,
+      "r10": 0.8427,
+      "f1_5": 0.6699,
+      "map": 0.9323,
+      "mrr": 0.975,
+      "ndcg5": 0.9262,
+      "ndcg10": 0.9155,
+      "mean_latency_ms": 14.404,
+      "p95_latency_ms": 18.3,
+      "pr_curve_11pt": [
+        0.9833,
+        0.9833,
+        0.9633,
+        0.955,
+        0.9517,
+        0.9517,
+        0.9517,
+        0.9367,
+        0.9225,
+        0.8392,
+        0.828
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001",
+            "PDF-005",
+            "PDF-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9683
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "EML-001",
+            "TXT-009",
+            "TXT-010"
+          ],
+          "ndcg5": 0.2285,
+          "map": 0.2646
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "TXT-007",
+            "TXT-019"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-008",
+            "TXT-011",
+            "TXT-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-002",
+            "DOCX-004",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "EML-015",
+            "PDF-006",
+            "EML-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9982
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-020",
+            "TXT-016",
+            "EML-016"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9599
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-018",
+            "DOCX-006",
+            "DOCX-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "DOCX-016"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-008",
+            "EML-007",
+            "EML-010"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9781
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-001",
+            "EML-005",
+            "EML-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8958
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "TXT-002",
+            "PDF-017",
+            "TXT-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-015",
+            "PDF-006",
+            "PDF-009"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8831
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-009",
+            "DOCX-010",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-006",
+            "TXT-007",
+            "TXT-019"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-017",
+            "TXT-016",
+            "TXT-015"
+          ],
+          "ndcg5": 0.8304,
+          "map": 0.786
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-002",
+            "PDF-003",
+            "PDF-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-005",
+            "EML-003"
+          ],
+          "ndcg5": 0.8688,
+          "map": 0.925
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-002",
+            "TXT-018",
+            "TXT-004"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-015",
+            "PDF-006",
+            "EML-010"
+          ],
+          "ndcg5": 0.5959,
+          "map": 0.9861
+        }
+      ]
+    },
+    "hybrid": {
+      "p5": 0.97,
+      "p10": 0.805,
+      "r5": 0.5525,
+      "r10": 0.8584,
+      "f1_5": 0.6817,
+      "map": 0.9406,
+      "mrr": 1.0,
+      "ndcg5": 0.9589,
+      "ndcg10": 0.9377,
+      "mean_latency_ms": 15.399,
+      "p95_latency_ms": 21.125,
+      "pr_curve_11pt": [
+        1.0,
+        1.0,
+        1.0,
+        0.9783,
+        0.9772,
+        0.9702,
+        0.9631,
+        0.9569,
+        0.9307,
+        0.8086,
+        0.7676
+      ],
+      "per_query": [
+        {
+          "query_id": "U1",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "PDF-001",
+            "PDF-005",
+            "EML-001"
+          ],
+          "ndcg5": 0.899,
+          "map": 0.8598
+        },
+        {
+          "query_id": "U2",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "TXT-009",
+            "DOCX-006",
+            "TXT-010"
+          ],
+          "ndcg5": 0.7638,
+          "map": 0.8099
+        },
+        {
+          "query_id": "U3",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-001",
+            "DOCX-002",
+            "DOCX-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U4",
+          "subtype": "Exact/Keyword",
+          "top_3_ids": [
+            "DOCX-008",
+            "DOCX-018",
+            "TXT-011"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U5",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-004",
+            "DOCX-002",
+            "DOCX-005"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U6",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-006",
+            "EML-014",
+            "EML-015"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9729
+        },
+        {
+          "query_id": "U7",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "PDF-020",
+            "TXT-017",
+            "EML-017"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9886
+        },
+        {
+          "query_id": "U8",
+          "subtype": "Topical",
+          "top_3_ids": [
+            "DOCX-006",
+            "DOCX-007",
+            "DOCX-018"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "U9",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-003",
+            "PDF-005",
+            "EML-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9325
+        },
+        {
+          "query_id": "U10",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-008",
+            "EML-010",
+            "EML-007"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8233
+        },
+        {
+          "query_id": "U11",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "EML-005",
+            "EML-001",
+            "EML-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8533
+        },
+        {
+          "query_id": "U12",
+          "subtype": "Semantic/Paraphrased",
+          "top_3_ids": [
+            "PDF-016",
+            "TXT-004",
+            "TXT-002"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.8883
+        },
+        {
+          "query_id": "H1",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-006",
+            "EML-015",
+            "PDF-008"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.861
+        },
+        {
+          "query_id": "H2",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "DOCX-009",
+            "TXT-011",
+            "DOCX-020"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H3",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-006",
+            "TXT-007",
+            "DOCX-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H4",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-016",
+            "TXT-017",
+            "DOCX-014"
+          ],
+          "ndcg5": 1.0,
+          "map": 0.9594
+        },
+        {
+          "query_id": "H5",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "PDF-002",
+            "PDF-001",
+            "PDF-003"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H6",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-002",
+            "EML-003",
+            "EML-005"
+          ],
+          "ndcg5": 0.8688,
+          "map": 0.9667
+        },
+        {
+          "query_id": "H7",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "TXT-002",
+            "TXT-004",
+            "TXT-001"
+          ],
+          "ndcg5": 1.0,
+          "map": 1.0
+        },
+        {
+          "query_id": "H8",
+          "subtype": "Hybrid",
+          "top_3_ids": [
+            "EML-015",
+            "PDF-014",
+            "EML-010"
+          ],
+          "ndcg5": 0.6455,
+          "map": 0.8964
+        }
+      ]
+    }
+  },
+  "classifier_benchmark": {
+    "classes": [
+      "Advising Email",
+      "Assignment",
+      "Course Feedback",
+      "PDF Report"
+    ],
+    "models": {
+      "Linear SVM": {
+        "accuracy": 0.9875,
+        "macro_f1": 0.9875,
+        "per_class": {
+          "Advising Email": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Assignment": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1": 0.9744,
+            "support": 20
+          },
+          "Course Feedback": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "PDF Report": {
+            "precision": 0.9524,
+            "recall": 1.0,
+            "f1": 0.9756,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            19,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20
+          ]
+        ]
+      },
+      "Multinomial Naive Bayes": {
+        "accuracy": 0.9875,
+        "macro_f1": 0.9875,
+        "per_class": {
+          "Advising Email": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          },
+          "Assignment": {
+            "precision": 1.0,
+            "recall": 0.95,
+            "f1": 0.9744,
+            "support": 20
+          },
+          "Course Feedback": {
+            "precision": 0.9524,
+            "recall": 1.0,
+            "f1": 0.9756,
+            "support": 20
+          },
+          "PDF Report": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "support": 20
+          }
+        },
+        "confusion_matrix": [
+          [
+            20,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            19,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            20,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            20
+          ]
+        ]
+      }
+    },
+    "best_model": "Linear SVM"
+  },
+  "classifier_ablation": {
+    "description": "Body-only (title and format headers stripped)",
+    "models": {
+      "Linear SVM": {
+        "accuracy": 0.9875,
+        "macro_f1": 0.9875
+      },
+      "Multinomial Naive Bayes": {
+        "accuracy": 0.9875,
+        "macro_f1": 0.9875
+      }
+    }
+  },
+  "ablation_study": {
+    "boolean_ablation": [
+      {
+        "label": "Strict Boolean (AND only)",
+        "fallback_or": false,
+        "map": 0.1074,
+        "mrr": 0.3333,
+        "ndcg5": 0.2677,
+        "p5": 0.2,
+        "r10": 0.1074,
+        "zero_hit_queries": 8
+      },
+      {
+        "label": "Extended Boolean (OR fallback)",
+        "fallback_or": true,
+        "map": 0.6395,
+        "mrr": 1.0,
+        "ndcg5": 0.8882,
+        "p5": 0.8,
+        "r10": 0.5878,
+        "zero_hit_queries": 0
+      }
+    ],
+    "rrf_grid": [
+      {
+        "label": "RRF (k=10, 0.60/0.40)",
+        "rrf_k": 10,
+        "bm25_weight": 0.6,
+        "semantic_weight": 0.4,
+        "map": 0.9353,
+        "ndcg5": 0.9745,
+        "p5": 0.9667,
+        "r10": 0.8145,
+        "exact_ndcg5": 0.9236,
+        "paraphrased_ndcg5": 1.0
+      },
+      {
+        "label": "RRF (k=20, 0.60/0.40, default)",
+        "rrf_k": 20,
+        "bm25_weight": 0.6,
+        "semantic_weight": 0.4,
+        "map": 0.9274,
+        "ndcg5": 0.9719,
+        "p5": 0.9667,
+        "r10": 0.8069,
+        "exact_ndcg5": 0.9157,
+        "paraphrased_ndcg5": 1.0
+      },
+      {
+        "label": "RRF (k=60, 0.60/0.40)",
+        "rrf_k": 60,
+        "bm25_weight": 0.6,
+        "semantic_weight": 0.4,
+        "map": 0.9093,
+        "ndcg5": 0.965,
+        "p5": 0.9333,
+        "r10": 0.7918,
+        "exact_ndcg5": 0.8949,
+        "paraphrased_ndcg5": 1.0
+      },
+      {
+        "label": "RRF (k=20, 0.30/0.70)",
+        "rrf_k": 20,
+        "bm25_weight": 0.3,
+        "semantic_weight": 0.7,
+        "map": 0.9249,
+        "ndcg5": 0.9376,
+        "p5": 0.9333,
+        "r10": 0.7954,
+        "exact_ndcg5": 0.8129,
+        "paraphrased_ndcg5": 1.0
+      },
+      {
+        "label": "RRF (k=20, 0.50/0.50)",
+        "rrf_k": 20,
+        "bm25_weight": 0.5,
+        "semantic_weight": 0.5,
+        "map": 0.9221,
+        "ndcg5": 0.9575,
+        "p5": 0.95,
+        "r10": 0.7994,
+        "exact_ndcg5": 0.8724,
+        "paraphrased_ndcg5": 1.0
+      },
+      {
+        "label": "RRF (k=20, 0.80/0.20)",
+        "rrf_k": 20,
+        "bm25_weight": 0.8,
+        "semantic_weight": 0.2,
+        "map": 0.9305,
+        "ndcg5": 0.9697,
+        "p5": 0.95,
+        "r10": 0.8221,
+        "exact_ndcg5": 0.9747,
+        "paraphrased_ndcg5": 0.9344
+      }
+    ]
+  },
+  "multipage_chunking_check": {
+    "target_word_offset": 1400,
+    "unchunked_total_vectors": 4,
+    "unchunked_target_rank": 3,
+    "unchunked_target_score": -0.054367,
+    "chunked_total_vectors": 42,
+    "chunked_target_rank": 1,
+    "chunked_target_score": 0.594128,
+    "real_pdf_check": {
+      "pages": 24,
+      "extracted_words": 5633,
+      "chunks_created": 40
+    }
+  },
+  "real_coursework_stress_test": {
+    "available": true,
+    "text_pdfs": 6,
+    "ocr_flagged_pdfs": 1,
+    "text_pages": 260,
+    "ocr_pages": 15,
+    "total_pages": 275,
+    "total_words": 34986,
+    "total_chunks": 251,
+    "files": [
+      {
+        "doc_id": "REAL-CV",
+        "domain": "Computer Vision",
+        "pages": 24,
+        "words": 5832,
+        "ocr_required": false
+      },
+      {
+        "doc_id": "REAL-DSA",
+        "domain": "Data Structures & Algorithms",
+        "pages": 31,
+        "words": 7842,
+        "ocr_required": false
+      },
+      {
+        "doc_id": "REAL-APP",
+        "domain": "Application Development",
+        "pages": 61,
+        "words": 7451,
+        "ocr_required": false
+      },
+      {
+        "doc_id": "REAL-UIUX",
+        "domain": "UI/UX Design",
+        "pages": 46,
+        "words": 3556,
+        "ocr_required": false
+      },
+      {
+        "doc_id": "REAL-AI",
+        "domain": "AI & Data Science",
+        "pages": 43,
+        "words": 6980,
+        "ocr_required": false
+      },
+      {
+        "doc_id": "REAL-WEB",
+        "domain": "Web Programming",
+        "pages": 55,
+        "words": 3325,
+        "ocr_required": false
+      },
+      {
+        "doc_id": "REAL-SCAN",
+        "domain": "Image-Only PDF (OCR Edge Case)",
+        "pages": 15,
+        "words": 0,
+        "ocr_required": true
+      }
+    ],
+    "models": [
+      {
+        "label": "Unchunked Semantic (256-tok cap)",
+        "hit_at_1": 0.5,
+        "mrr": 0.6667,
+        "build_time_s": 0.463,
+        "median_latency_ms": 13.18,
+        "per_query": [
+          {
+            "target_id": "REAL-CV",
+            "rank": 1,
+            "score": 0.2517
+          },
+          {
+            "target_id": "REAL-DSA",
+            "rank": 1,
+            "score": 0.3942
+          },
+          {
+            "target_id": "REAL-APP",
+            "rank": 4,
+            "score": 0.0095
+          },
+          {
+            "target_id": "REAL-UIUX",
+            "rank": 4,
+            "score": 0.1514
+          },
+          {
+            "target_id": "REAL-AI",
+            "rank": 2,
+            "score": 0.1896
+          },
+          {
+            "target_id": "REAL-WEB",
+            "rank": 1,
+            "score": 0.2253
+          }
+        ],
+        "mean_target_cosine": 0.2036
+      },
+      {
+        "label": "Chunked MaxP Semantic (180w/40w)",
+        "hit_at_1": 1.0,
+        "mrr": 1.0,
+        "build_time_s": 11.103,
+        "median_latency_ms": 13.88,
+        "per_query": [
+          {
+            "target_id": "REAL-CV",
+            "rank": 1,
+            "score": 0.5115
+          },
+          {
+            "target_id": "REAL-DSA",
+            "rank": 1,
+            "score": 0.6595
+          },
+          {
+            "target_id": "REAL-APP",
+            "rank": 1,
+            "score": 0.6429
+          },
+          {
+            "target_id": "REAL-UIUX",
+            "rank": 1,
+            "score": 0.6017
+          },
+          {
+            "target_id": "REAL-AI",
+            "rank": 1,
+            "score": 0.6102
+          },
+          {
+            "target_id": "REAL-WEB",
+            "rank": 1,
+            "score": 0.6407
+          }
+        ],
+        "mean_target_cosine": 0.6111
+      },
+      {
+        "label": "Okapi BM25",
+        "hit_at_1": 1.0,
+        "mrr": 1.0,
+        "build_time_s": 0.412,
+        "median_latency_ms": 0.24,
+        "per_query": [
+          {
+            "target_id": "REAL-CV",
+            "rank": 1,
+            "score": 16.3376
+          },
+          {
+            "target_id": "REAL-DSA",
+            "rank": 1,
+            "score": 20.9283
+          },
+          {
+            "target_id": "REAL-APP",
+            "rank": 1,
+            "score": 12.8484
+          },
+          {
+            "target_id": "REAL-UIUX",
+            "rank": 1,
+            "score": 15.7963
+          },
+          {
+            "target_id": "REAL-AI",
+            "rank": 1,
+            "score": 17.1467
+          },
+          {
+            "target_id": "REAL-WEB",
+            "rank": 1,
+            "score": 21.2743
+          }
+        ]
+      },
+      {
+        "label": "Hybrid RRF (BM25 + MaxP)",
+        "hit_at_1": 1.0,
+        "mrr": 1.0,
+        "build_time_s": 11.515,
+        "median_latency_ms": 14.14,
+        "per_query": [
+          {
+            "target_id": "REAL-CV",
+            "rank": 1,
+            "score": 0.0476
+          },
+          {
+            "target_id": "REAL-DSA",
+            "rank": 1,
+            "score": 0.0476
+          },
+          {
+            "target_id": "REAL-APP",
+            "rank": 1,
+            "score": 0.0476
+          },
+          {
+            "target_id": "REAL-UIUX",
+            "rank": 1,
+            "score": 0.0476
+          },
+          {
+            "target_id": "REAL-AI",
+            "rank": 1,
+            "score": 0.0476
+          },
+          {
+            "target_id": "REAL-WEB",
+            "rank": 1,
+            "score": 0.0476
+          }
+        ]
+      }
+    ]
+  },
+  "scalability_benchmark": [
+    {
+      "scale_factor": "1x",
+      "num_docs": 80,
+      "build_time_s": {
+        "boolean": 0.124,
+        "tfidf": 0.1187,
+        "bm25": 0.091,
+        "semantic": 2.6162,
+        "hybrid": 2.7073
+      },
+      "query_latency_ms": {
+        "boolean": 0.117,
+        "tfidf": 0.692,
+        "bm25": 0.229,
+        "semantic": 11.313,
+        "hybrid": 12.531
+      }
+    },
+    {
+      "scale_factor": "2x",
+      "num_docs": 160,
+      "build_time_s": {
+        "boolean": 0.1726,
+        "tfidf": 0.179,
+        "bm25": 0.1782,
+        "semantic": 4.9623,
+        "hybrid": 5.1404
+      },
+      "query_latency_ms": {
+        "boolean": 0.184,
+        "tfidf": 0.811,
+        "bm25": 0.478,
+        "semantic": 14.243,
+        "hybrid": 13.302
+      }
+    },
+    {
+      "scale_factor": "5x",
+      "num_docs": 400,
+      "build_time_s": {
+        "boolean": 0.4565,
+        "tfidf": 0.4521,
+        "bm25": 0.4374,
+        "semantic": 11.6138,
+        "hybrid": 12.0512
+      },
+      "query_latency_ms": {
+        "boolean": 0.185,
+        "tfidf": 1.194,
+        "bm25": 1.257,
+        "semantic": 11.086,
+        "hybrid": 12.903
+      }
+    },
+    {
+      "scale_factor": "10x",
+      "num_docs": 800,
+      "build_time_s": {
+        "boolean": 0.9305,
+        "tfidf": 0.9437,
+        "bm25": 0.7799,
+        "semantic": 22.6274,
+        "hybrid": 23.4073
+      },
+      "query_latency_ms": {
+        "boolean": 0.415,
+        "tfidf": 1.608,
+        "bm25": 1.782,
+        "semantic": 10.836,
+        "hybrid": 14.436
+      }
+    }
+  ],
+  "statistical_comparison": {
+    "n_queries": 12,
+    "hybrid_vs_bm25_ndcg5_mean_delta": 0.0156,
+    "bootstrap_ci95": [
+      -0.0434,
+      0.0815
+    ],
+    "wins_ties_losses": {
+      "wins": 2,
+      "ties": 9,
+      "losses": 1
+    }
+  }
+}

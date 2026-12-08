@@ -1,0 +1,593 @@
+{
+  "structured_queries": [
+    {
+      "query_id": "S1",
+      "subtype": "SQL",
+      "description": "Computer Science students on Academic Probation",
+      "params": {
+        "department": "Computer Science",
+        "standing": "Academic Probation"
+      },
+      "expected_ids": [
+        "STU-1021",
+        "STU-1049",
+        "STU-1077",
+        "STU-1105"
+      ]
+    },
+    {
+      "query_id": "S2",
+      "subtype": "SQL",
+      "description": "Data Analytics Dean's List students (GPA >= 3.60)",
+      "params": {
+        "department": "Data Analytics",
+        "min_gpa": 3.6
+      },
+      "expected_ids": [
+        "STU-1034",
+        "STU-1054",
+        "STU-1074",
+        "STU-1094",
+        "STU-1114"
+      ]
+    },
+    {
+      "query_id": "S3",
+      "subtype": "SQL",
+      "description": "At-risk students with GPA <= 2.20 and avg attendance <= 75%",
+      "params": {
+        "max_gpa": 2.2,
+        "max_attendance": 0.75
+      },
+      "expected_ids": [
+        "STU-1007",
+        "STU-1014",
+        "STU-1015",
+        "STU-1020",
+        "STU-1021",
+        "STU-1028",
+        "STU-1030",
+        "STU-1035",
+        "STU-1042",
+        "STU-1045",
+        "STU-1049",
+        "STU-1050",
+        "STU-1056",
+        "STU-1063",
+        "STU-1070",
+        "STU-1077",
+        "STU-1080",
+        "STU-1084",
+        "STU-1085",
+        "STU-1091",
+        "STU-1095",
+        "STU-1098",
+        "STU-1105",
+        "STU-1112",
+        "STU-1119",
+        "STU-1120"
+      ]
+    },
+    {
+      "query_id": "S4",
+      "subtype": "SQL",
+      "description": "Students enrolled in CS301",
+      "params": {
+        "course_code": "CS301"
+      },
+      "expected_ids": [
+        "STU-1001",
+        "STU-1005",
+        "STU-1009",
+        "STU-1013",
+        "STU-1021",
+        "STU-1029",
+        "STU-1033",
+        "STU-1037",
+        "STU-1039",
+        "STU-1041",
+        "STU-1049",
+        "STU-1053",
+        "STU-1057",
+        "STU-1061",
+        "STU-1065",
+        "STU-1067",
+        "STU-1069",
+        "STU-1073",
+        "STU-1077",
+        "STU-1081",
+        "STU-1084",
+        "STU-1085",
+        "STU-1089",
+        "STU-1093",
+        "STU-1095",
+        "STU-1097",
+        "STU-1101",
+        "STU-1102",
+        "STU-1105",
+        "STU-1109",
+        "STU-1113"
+      ]
+    },
+    {
+      "query_id": "S5",
+      "subtype": "SQL",
+      "description": "Year 4 Software Engineering students",
+      "params": {
+        "department": "Software Engineering",
+        "year_level": 4
+      },
+      "expected_ids": [
+        "STU-1004",
+        "STU-1008",
+        "STU-1012",
+        "STU-1016",
+        "STU-1020",
+        "STU-1024",
+        "STU-1028",
+        "STU-1032",
+        "STU-1036",
+        "STU-1040",
+        "STU-1044",
+        "STU-1048",
+        "STU-1052",
+        "STU-1056",
+        "STU-1060",
+        "STU-1064",
+        "STU-1068",
+        "STU-1072",
+        "STU-1076",
+        "STU-1080",
+        "STU-1084",
+        "STU-1088",
+        "STU-1092",
+        "STU-1096",
+        "STU-1100",
+        "STU-1104",
+        "STU-1108",
+        "STU-1112",
+        "STU-1116",
+        "STU-1120"
+      ]
+    },
+    {
+      "query_id": "S6",
+      "subtype": "SQL",
+      "description": "Fall 2025 students on Academic Warning",
+      "params": {
+        "standing": "Academic Warning",
+        "term": "Fall 2025"
+      },
+      "expected_ids": [
+        "STU-1005",
+        "STU-1015",
+        "STU-1025",
+        "STU-1045",
+        "STU-1055",
+        "STU-1065",
+        "STU-1075",
+        "STU-1085",
+        "STU-1095",
+        "STU-1115"
+      ]
+    },
+    {
+      "query_id": "S7",
+      "subtype": "SQL",
+      "description": "Students scoring >= 80 in DA210",
+      "params": {
+        "course_code": "DA210",
+        "min_score": 80.0
+      },
+      "expected_ids": [
+        "STU-1002",
+        "STU-1013",
+        "STU-1017",
+        "STU-1022",
+        "STU-1046",
+        "STU-1074",
+        "STU-1079",
+        "STU-1086",
+        "STU-1094",
+        "STU-1106",
+        "STU-1114"
+      ]
+    },
+    {
+      "query_id": "S8",
+      "subtype": "XML",
+      "description": "XML XPath: All Computer Science courses",
+      "xpath": ".//course[@department='Computer Science']",
+      "expected_ids": [
+        "CS101",
+        "CS204",
+        "CS301",
+        "CS405"
+      ]
+    },
+    {
+      "query_id": "S9",
+      "subtype": "XML",
+      "description": "XML XPath: Courses requiring CS204 as prerequisite",
+      "xpath": ".//course[prerequisites/prereq='CS204']",
+      "expected_ids": [
+        "CS301",
+        "CS405"
+      ]
+    },
+    {
+      "query_id": "S10",
+      "subtype": "XML",
+      "description": "XML XPath: 30-credit capstone courses",
+      "xpath": ".//course[credits='30']",
+      "expected_ids": [
+        "SE402"
+      ]
+    }
+  ],
+  "unstructured_queries": [
+    {
+      "query_id": "U1",
+      "subtype": "Exact/Keyword",
+      "query": "STU-1005 CS405 SEC-402 citation",
+      "relevant_docs": {
+        "PDF-001": 2,
+        "PDF-002": 1,
+        "PDF-003": 1,
+        "PDF-004": 1,
+        "PDF-005": 1,
+        "DOCX-016": 1,
+        "EML-020": 1
+      }
+    },
+    {
+      "query_id": "U2",
+      "subtype": "Exact/Keyword",
+      "query": "STU-1027 CS301 FAISS all-MiniLM-L6-v2",
+      "relevant_docs": {
+        "DOCX-006": 2,
+        "DOCX-007": 1,
+        "DOCX-008": 1,
+        "DOCX-009": 1,
+        "DOCX-010": 1,
+        "DOCX-018": 1,
+        "DOCX-020": 1,
+        "TXT-009": 1,
+        "TXT-010": 1,
+        "TXT-011": 1,
+        "TXT-020": 1
+      }
+    },
+    {
+      "query_id": "U3",
+      "subtype": "Exact/Keyword",
+      "query": "DA210 B-tree composite indexes EXPLAIN QUERY PLAN",
+      "relevant_docs": {
+        "DOCX-001": 2,
+        "DOCX-002": 2,
+        "DOCX-003": 2,
+        "DOCX-004": 2,
+        "DOCX-005": 2,
+        "DOCX-017": 2,
+        "TXT-006": 2,
+        "TXT-007": 2,
+        "TXT-008": 2,
+        "TXT-019": 2
+      }
+    },
+    {
+      "query_id": "U4",
+      "subtype": "Exact/Keyword",
+      "query": "CS301 Okapi BM25 Reciprocal Rank Fusion k=60",
+      "relevant_docs": {
+        "DOCX-006": 2,
+        "DOCX-007": 2,
+        "DOCX-008": 2,
+        "DOCX-009": 2,
+        "DOCX-010": 2,
+        "DOCX-018": 2,
+        "DOCX-020": 2,
+        "TXT-009": 2,
+        "TXT-010": 2,
+        "TXT-011": 2,
+        "TXT-020": 2
+      }
+    },
+    {
+      "query_id": "U5",
+      "subtype": "Topical",
+      "query": "relational database schema normalization and SQL query latency tuning",
+      "relevant_docs": {
+        "DOCX-001": 2,
+        "DOCX-002": 2,
+        "DOCX-003": 2,
+        "DOCX-004": 2,
+        "DOCX-005": 2,
+        "DOCX-017": 2,
+        "TXT-006": 2,
+        "TXT-007": 2,
+        "TXT-008": 2,
+        "TXT-019": 2
+      }
+    },
+    {
+      "query_id": "U6",
+      "subtype": "Topical",
+      "query": "academic probation recovery plan and mandatory tutoring advising",
+      "relevant_docs": {
+        "PDF-006": 2,
+        "PDF-007": 2,
+        "PDF-008": 2,
+        "PDF-009": 2,
+        "PDF-010": 2,
+        "PDF-011": 1,
+        "PDF-012": 1,
+        "PDF-013": 1,
+        "PDF-014": 1,
+        "PDF-015": 1,
+        "EML-006": 1,
+        "EML-007": 1,
+        "EML-008": 1,
+        "EML-009": 1,
+        "EML-010": 1,
+        "EML-011": 2,
+        "EML-012": 2,
+        "EML-013": 2,
+        "EML-014": 2,
+        "EML-015": 2,
+        "TXT-012": 2,
+        "TXT-013": 2,
+        "TXT-015": 1
+      }
+    },
+    {
+      "query_id": "U7",
+      "subtype": "Topical",
+      "query": "senior capstone research supervision and thesis methodology feedback",
+      "relevant_docs": {
+        "PDF-020": 2,
+        "DOCX-011": 2,
+        "DOCX-012": 2,
+        "DOCX-013": 2,
+        "DOCX-014": 2,
+        "DOCX-015": 2,
+        "DOCX-019": 2,
+        "EML-016": 2,
+        "EML-017": 2,
+        "EML-018": 2,
+        "EML-019": 2,
+        "TXT-016": 2,
+        "TXT-017": 2
+      }
+    },
+    {
+      "query_id": "U8",
+      "subtype": "Topical",
+      "query": "dense semantic embeddings versus lexical ranking in information retrieval",
+      "relevant_docs": {
+        "DOCX-006": 2,
+        "DOCX-007": 2,
+        "DOCX-008": 2,
+        "DOCX-009": 2,
+        "DOCX-010": 2,
+        "DOCX-018": 2,
+        "DOCX-020": 2,
+        "TXT-009": 2,
+        "TXT-010": 2,
+        "TXT-011": 2,
+        "TXT-020": 2
+      }
+    },
+    {
+      "query_id": "U9",
+      "subtype": "Semantic/Paraphrased",
+      "query": "disciplinary inquiry for presenting borrowed internet prose without scholarly attribution",
+      "relevant_docs": {
+        "PDF-001": 2,
+        "PDF-002": 2,
+        "PDF-003": 2,
+        "PDF-004": 2,
+        "PDF-005": 2,
+        "DOCX-016": 2,
+        "EML-020": 2
+      }
+    },
+    {
+      "query_id": "U10",
+      "subtype": "Semantic/Paraphrased",
+      "query": "chronic truancy and missing early lectures due to personal hardship",
+      "relevant_docs": {
+        "PDF-006": 1,
+        "PDF-007": 1,
+        "PDF-008": 1,
+        "PDF-009": 1,
+        "PDF-010": 1,
+        "PDF-011": 2,
+        "PDF-012": 2,
+        "PDF-013": 2,
+        "PDF-014": 2,
+        "PDF-015": 2,
+        "EML-006": 2,
+        "EML-007": 2,
+        "EML-008": 2,
+        "EML-009": 2,
+        "EML-010": 2,
+        "EML-011": 1,
+        "EML-012": 1,
+        "EML-013": 1,
+        "EML-014": 1,
+        "EML-015": 1,
+        "TXT-012": 1,
+        "TXT-013": 1,
+        "TXT-015": 2
+      }
+    },
+    {
+      "query_id": "U11",
+      "subtype": "Semantic/Paraphrased",
+      "query": "requesting extra days for coursework submission after family hospitalization",
+      "relevant_docs": {
+        "EML-001": 2,
+        "EML-002": 2,
+        "EML-003": 2,
+        "EML-004": 2,
+        "EML-005": 2,
+        "TXT-014": 2
+      }
+    },
+    {
+      "query_id": "U12",
+      "subtype": "Semantic/Paraphrased",
+      "query": "slow assessment turnaround and obsolete workstations in practical rooms",
+      "relevant_docs": {
+        "PDF-016": 2,
+        "PDF-017": 2,
+        "PDF-018": 2,
+        "PDF-019": 2,
+        "TXT-001": 2,
+        "TXT-002": 2,
+        "TXT-003": 2,
+        "TXT-004": 2,
+        "TXT-005": 2,
+        "TXT-018": 2
+      }
+    }
+  ],
+  "hybrid_queries": [
+    {
+      "query_id": "H1",
+      "query": "Academic Probation students with intervention reports or advising emails",
+      "filters": {
+        "standing": "Academic Probation"
+      },
+      "relevant_docs": {
+        "PDF-006": 2,
+        "PDF-007": 2,
+        "PDF-008": 2,
+        "PDF-009": 2,
+        "PDF-010": 2,
+        "EML-011": 2,
+        "EML-012": 2,
+        "EML-013": 2,
+        "EML-014": 2,
+        "EML-015": 2
+      }
+    },
+    {
+      "query_id": "H2",
+      "query": "Computer Science documents about neural retrieval or embeddings",
+      "filters": {
+        "department": "Computer Science"
+      },
+      "relevant_docs": {
+        "DOCX-006": 2,
+        "DOCX-007": 2,
+        "DOCX-008": 2,
+        "DOCX-009": 2,
+        "DOCX-010": 2,
+        "DOCX-018": 2,
+        "DOCX-020": 2,
+        "TXT-009": 2,
+        "TXT-010": 2,
+        "TXT-011": 2,
+        "TXT-020": 2
+      }
+    },
+    {
+      "query_id": "H3",
+      "query": "Data Analytics coursework on database indexing and SQL optimization",
+      "filters": {
+        "department": "Data Analytics"
+      },
+      "relevant_docs": {
+        "DOCX-001": 2,
+        "DOCX-002": 2,
+        "DOCX-003": 2,
+        "DOCX-004": 2,
+        "DOCX-005": 2,
+        "DOCX-017": 2,
+        "TXT-006": 2,
+        "TXT-007": 2,
+        "TXT-008": 2,
+        "TXT-019": 2
+      }
+    },
+    {
+      "query_id": "H4",
+      "query": "Software Engineering capstone mentorship and thesis supervision",
+      "filters": {
+        "department": "Software Engineering"
+      },
+      "relevant_docs": {
+        "DOCX-011": 2,
+        "DOCX-012": 2,
+        "DOCX-013": 2,
+        "DOCX-014": 2,
+        "DOCX-015": 2,
+        "DOCX-019": 2,
+        "TXT-016": 2,
+        "TXT-017": 2
+      }
+    },
+    {
+      "query_id": "H5",
+      "query": "PDF reports concerning citation violations and unattributed copying",
+      "filters": {
+        "doc_type": "PDF Report"
+      },
+      "relevant_docs": {
+        "PDF-001": 2,
+        "PDF-002": 2,
+        "PDF-003": 2,
+        "PDF-004": 2,
+        "PDF-005": 2
+      }
+    },
+    {
+      "query_id": "H6",
+      "query": "Advising emails from students requesting extra time on submissions",
+      "filters": {
+        "doc_type": "Advising Email"
+      },
+      "relevant_docs": {
+        "EML-001": 2,
+        "EML-002": 2,
+        "EML-003": 2,
+        "EML-004": 2,
+        "EML-005": 2
+      }
+    },
+    {
+      "query_id": "H7",
+      "query": "Course feedback criticizing aging workstations and slow grading",
+      "filters": {
+        "doc_type": "Course Feedback"
+      },
+      "relevant_docs": {
+        "TXT-001": 2,
+        "TXT-002": 2,
+        "TXT-003": 2,
+        "TXT-004": 2,
+        "TXT-005": 2,
+        "TXT-018": 2
+      }
+    },
+    {
+      "query_id": "H8",
+      "query": "Spring 2026 probation or absenteeism cases requiring advising",
+      "filters": {
+        "term": "Spring 2026"
+      },
+      "relevant_docs": {
+        "PDF-006": 1,
+        "PDF-009": 1,
+        "PDF-012": 2,
+        "PDF-014": 2,
+        "EML-010": 2,
+        "EML-012": 1,
+        "EML-015": 1,
+        "TXT-015": 2
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# Python & test caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Private local stress-test PDFs, coursework brief, and presentation deliverables
+data/real_stress_pdfs/
+COMP 1859 Coursework -Questions 2026-27.docx
+/presentation/
+
+# Compiled report documents
+/COMP1859_SmartEdU_IR_Report.docx
+/COMP1859_SmartEdU_IR_Report.pdf
+
+# Regenerable FAISS binary cache
+data/evaluation/cache/
+
+# OS, Google Drive, Word lock files & IDE metadata
+desktop.ini
+Thumbs.db
+.DS_Store
+~$*.docx
+.vscode/
+.idea/

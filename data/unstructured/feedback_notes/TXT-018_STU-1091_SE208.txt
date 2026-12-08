@@ -1,0 +1,7 @@
+Course Evaluation ID: TXT-018
+Course: SE208 - Web APIs and Microservice Architecture
+Department: Software Engineering | Term: Spring 2026
+Student Rating: 3.2 / 5.0
+
+Strengths: Instructor explained theoretical concepts clearly.
+Areas for Improvement: Aging desktop machines in Lab B lacked sufficient memory, and delayed marking of coursework meant we received comments only after the final exam.

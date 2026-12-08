@@ -1,0 +1,7 @@
+Course Evaluation ID: TXT-004
+Course: CS204 - Data Structures and Algorithms
+Department: Computer Science | Term: Spring 2026
+Student Rating: 3.1 / 5.0
+
+Strengths: The lecture slides and coding demonstrations were well structured.
+Areas for Improvement: Outdated lab computers froze frequently during indexing exercises, and slow grading turnaround left students waiting four weeks for midterm feedback.

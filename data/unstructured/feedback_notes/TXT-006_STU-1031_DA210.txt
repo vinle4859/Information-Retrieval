@@ -1,0 +1,7 @@
+Course Evaluation ID: TXT-006
+Course: DA210 - Database Systems and SQL Optimization
+Department: Data Analytics | Term: Spring 2026
+Student Rating: 4.8 / 5.0
+
+Strengths: The SQL B-tree indexing and query plan optimization labs directly improved our understanding of relational database performance.
+Areas for Improvement: Include one additional workshop on distributed partitioning.

@@ -1,0 +1,7 @@
+Course Evaluation ID: TXT-005
+Course: DA210 - Database Systems and SQL Optimization
+Department: Data Analytics | Term: Spring 2026
+Student Rating: 3.2 / 5.0
+
+Strengths: Instructor explained theoretical concepts clearly.
+Areas for Improvement: Aging desktop machines in Lab B lacked sufficient memory, and delayed marking of coursework meant we received comments only after the final exam.
